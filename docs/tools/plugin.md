@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw plugins/extensions: discovery, config, and safety"
 read_when:

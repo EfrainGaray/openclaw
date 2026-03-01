@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { CommonChannelMessagingConfig } from "./types.channel-messaging-common.js";
 
 export type SignalReactionNotificationMode = "off" | "own" | "all" | "allowlist";

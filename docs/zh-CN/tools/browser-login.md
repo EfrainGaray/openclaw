@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你需要为浏览器自动化登录网站

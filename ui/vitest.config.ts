@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { playwright } from "@vitest/browser-playwright";
 import { defineConfig } from "vitest/config";
 

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # A2UI Protocol Message Validation Logic
 
 This document outlines the validation rules implemented in the `validateSchema` function. The purpose of this validator is to check for constraints that are not easily expressed in the JSON schema itself, such as conditional requirements and reference integrity.

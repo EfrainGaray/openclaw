@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { NpmIntegrityDrift, NpmSpecResolution } from "./install-source-utils.js";
 
 export type NpmIntegrityDriftPayload = {

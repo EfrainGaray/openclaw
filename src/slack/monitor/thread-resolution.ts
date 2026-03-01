@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WebClient as SlackWebClient } from "@slack/web-api";
 import { logVerbose, shouldLogVerbose } from "../../globals.js";
 import { pruneMapToMaxSize } from "../../infra/map-size.js";

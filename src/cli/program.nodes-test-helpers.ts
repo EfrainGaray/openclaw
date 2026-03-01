@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const IOS_NODE = {
   nodeId: "ios-node",
   displayName: "iOS Node",

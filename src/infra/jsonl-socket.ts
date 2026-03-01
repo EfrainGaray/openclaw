@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import net from "node:net";
 
 export async function requestJsonlSocket<T>(params: {

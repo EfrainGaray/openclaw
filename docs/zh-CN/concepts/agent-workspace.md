@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你需要解释智能体工作区或其文件布局

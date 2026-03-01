@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function normalizeSlackToken(raw?: string): string | undefined {
   const trimmed = raw?.trim();
   return trimmed ? trimmed : undefined;

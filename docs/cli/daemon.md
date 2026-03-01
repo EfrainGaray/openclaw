@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI reference for `openclaw daemon` (legacy alias for gateway service management)"
 read_when:

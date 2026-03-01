@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use OpenAI via API keys or Codex subscription in OpenClaw"
 read_when:

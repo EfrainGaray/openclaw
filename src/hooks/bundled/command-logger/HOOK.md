@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: command-logger
 description: "Log all command events to a centralized audit file"

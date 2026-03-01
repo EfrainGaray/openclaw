@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Track outbound session mirroring refactor notes, decisions, tests, and open items.
 title: 出站会话镜像重构（Issue

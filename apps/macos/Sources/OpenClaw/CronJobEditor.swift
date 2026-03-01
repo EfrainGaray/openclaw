@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import Observation
 import OpenClawProtocol
 import SwiftUI

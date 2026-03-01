@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 public enum TalkPromptBuilder: Sendable {
     public static func build(
         transcript: String,

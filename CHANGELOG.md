@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Changelog
 
 Docs: https://docs.openclaw.ai

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 从 CLI 运行 Gateway 网关（开发或服务器）

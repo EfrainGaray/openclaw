@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: sag
 description: ElevenLabs text-to-speech with mac-style say UX.

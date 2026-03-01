@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # MiniMax OAuth (OpenClaw plugin)
 
 OAuth provider plugin for **MiniMax** (OAuth).

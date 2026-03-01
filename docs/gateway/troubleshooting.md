@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Deep troubleshooting runbook for gateway, channels, automation, nodes, and browser"
 read_when:

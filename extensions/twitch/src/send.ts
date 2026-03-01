@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Twitch message sending functions with dependency injection support.
  *

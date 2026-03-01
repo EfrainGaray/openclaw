@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SecretInput } from "./types.secrets.js";
 
 export const MODEL_APIS = [

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { scot, da } from "@urbit/aura";
 
 export type TlonPokeApi = {

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Context window + compaction: how OpenClaw keeps sessions under model limits"
 read_when:

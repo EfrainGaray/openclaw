@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type StreamingMode = "off" | "partial" | "block" | "progress";
 export type DiscordPreviewStreamMode = "off" | "partial" | "block";
 export type TelegramPreviewStreamMode = "off" | "partial" | "block";

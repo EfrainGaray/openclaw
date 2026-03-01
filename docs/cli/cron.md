@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI reference for `openclaw cron` (schedule and run background jobs)"
 read_when:

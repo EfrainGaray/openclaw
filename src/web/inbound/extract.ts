@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { proto } from "@whiskeysockets/baileys";
 import {
   extractMessageContent,

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Per-agent sandbox + tool restrictions, precedence, and examples"
 title: Multi-Agent Sandbox & Tools

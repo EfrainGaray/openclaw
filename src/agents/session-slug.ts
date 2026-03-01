@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const SLUG_ADJECTIVES = [
   "amber",
   "briny",

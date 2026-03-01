@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import { confirm } from "@clack/prompts";
 import type { Command } from "commander";

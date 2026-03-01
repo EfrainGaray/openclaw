@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Table utilities and row/column manipulation operations for Feishu documents.
  *

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { RuntimeEnv } from "openclaw/plugin-sdk";
 import { vi } from "vitest";
 

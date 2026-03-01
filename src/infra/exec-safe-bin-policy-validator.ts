@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseExecArgvToken } from "./exec-approvals-analysis.js";
 import {
   buildLongFlagPrefixMap,

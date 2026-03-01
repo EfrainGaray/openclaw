@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI reference for `openclaw models` (status/list/set/scan, aliases, fallbacks, auth)"
 read_when:

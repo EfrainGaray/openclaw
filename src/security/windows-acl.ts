@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import { runExec } from "../process/exec.js";
 

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelAccountSnapshot, RuntimeEnv } from "openclaw/plugin-sdk";
 import WebSocket from "ws";
 import type { MattermostPost } from "./client.js";

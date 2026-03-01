@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Run OpenClaw with Ollama (local LLM runtime)"
 read_when:

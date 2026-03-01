@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { extractReadableContent, fetchFirecrawlContent } from "../src/agents/tools/web-tools.js";
 
 const DEFAULT_URLS = [

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { displayString } from "../utils.js";
 import { visibleWidth } from "./ansi.js";
 

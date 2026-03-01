@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { MsgContext } from "../../src/auto-reply/templating.js";
 import { buildDispatchInboundCaptureMock } from "./dispatch-inbound-capture.js";
 

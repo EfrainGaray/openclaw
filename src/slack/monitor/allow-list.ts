@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AllowlistMatch } from "../../channels/allowlist-match.js";
 import {
   normalizeHyphenSlug,

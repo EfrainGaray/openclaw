@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createSubsystemLogger } from "../../logging/subsystem.js";
 
 export const whatsappLog = createSubsystemLogger("gateway/channels/whatsapp");

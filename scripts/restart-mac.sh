@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Reset OpenClaw like Trimmy: kill running instances, rebuild, repackage, relaunch, verify.
 
 set -euo pipefail

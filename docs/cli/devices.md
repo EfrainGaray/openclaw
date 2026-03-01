@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI reference for `openclaw devices` (device pairing + token rotation/revocation)"
 read_when:

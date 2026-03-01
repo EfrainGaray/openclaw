@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { readFileSync } from "node:fs";
 import fs from "node:fs/promises";
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { spawn } from "node:child_process";
 import process from "node:process";
 import { fileURLToPath } from "node:url";

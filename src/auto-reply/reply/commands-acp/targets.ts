@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { callGateway } from "../../../gateway/call.js";
 import { getSessionBindingService } from "../../../infra/outbound/session-binding-service.js";
 import { resolveRequesterSessionKey } from "../commands-subagents/shared.js";

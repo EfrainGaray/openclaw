@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { BrowserBridge } from "../../browser/bridge-server.js";
 
 export const BROWSER_BRIDGES = new Map<

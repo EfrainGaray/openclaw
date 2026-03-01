@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import path from "node:path";
 
 export function isPathWithinBase(base: string, target: string): boolean {

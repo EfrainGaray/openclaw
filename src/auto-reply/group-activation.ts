@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeCommandBody } from "./commands-registry.js";
 
 export type GroupActivationMode = "mention" | "always";

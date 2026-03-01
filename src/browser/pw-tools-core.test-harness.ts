@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { beforeEach, vi } from "vitest";
 
 let currentPage: Record<string, unknown> | null = null;

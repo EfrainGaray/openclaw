@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { NodeListNode, PairedNode, PairingList, PendingRequest } from "./node-list-types.js";
 
 function asRecord(value: unknown): Record<string, unknown> {

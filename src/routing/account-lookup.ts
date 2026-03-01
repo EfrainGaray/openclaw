@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function resolveAccountEntry<T>(
   accounts: Record<string, T> | undefined,
   accountId: string,

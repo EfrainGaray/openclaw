@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHmac, randomBytes } from "node:crypto";
 import type { NextcloudTalkWebhookHeaders } from "./types.js";
 

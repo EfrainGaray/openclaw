@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { MSTeamsConfig } from "openclaw/plugin-sdk";
 
 export type MSTeamsCredentials = {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Relay abort without forwarding the Event argument as the abort reason.
  * Using .bind() avoids closure scope capture (memory leak prevention).

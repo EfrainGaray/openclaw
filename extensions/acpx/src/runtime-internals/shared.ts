@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ResolvedAcpxPluginConfig } from "../config.js";
 
 export type AcpxHandleState = {

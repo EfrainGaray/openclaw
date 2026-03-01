@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 permalink: /security/formal-verification/
 summary: 针对 OpenClaw 最高风险路径的机器检查安全模型。

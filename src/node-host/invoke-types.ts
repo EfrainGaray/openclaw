@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SkillBinTrustEntry } from "../infra/exec-approvals.js";
 
 export type SystemRunParams = {

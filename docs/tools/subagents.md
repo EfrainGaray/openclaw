@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Sub-agents: spawning isolated agent runs that announce results back to the requester chat"
 read_when:

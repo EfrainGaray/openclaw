@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { spawn, type SpawnOptions } from "node:child_process";
 import { stripAnsi } from "openclaw/plugin-sdk";
 import type { ZcaResult, ZcaRunOptions } from "./types.js";

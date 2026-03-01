@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 set -euo pipefail
 
 APP_BUNDLE="${1:-dist/OpenClaw.app}"

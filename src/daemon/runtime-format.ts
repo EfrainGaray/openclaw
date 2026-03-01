@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { formatRuntimeStatusWithDetails } from "../infra/runtime-status.ts";
 
 export type ServiceRuntimeLike = {

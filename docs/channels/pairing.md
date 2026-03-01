@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Pairing overview: approve who can DM you + which nodes can join"
 read_when:

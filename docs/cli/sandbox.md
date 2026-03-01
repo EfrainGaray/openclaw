@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: Sandbox CLI
 summary: "Manage sandbox containers and inspect effective sandbox policy"

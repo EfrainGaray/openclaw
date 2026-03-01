@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when: You want multiple isolated agents (workspaces + auth) in one gateway process.
 status: active

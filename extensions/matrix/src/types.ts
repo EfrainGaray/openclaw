@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { DmPolicy, GroupPolicy } from "openclaw/plugin-sdk";
 export type { DmPolicy, GroupPolicy };
 

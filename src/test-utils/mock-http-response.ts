@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ServerResponse } from "node:http";
 
 export function createMockServerResponse(): ServerResponse & { body?: string } {

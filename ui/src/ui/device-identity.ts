@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { getPublicKeyAsync, signAsync, utils } from "@noble/ed25519";
 
 type StoredIdentity = {

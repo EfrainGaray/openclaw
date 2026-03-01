@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type MinimalTheme = {
   dim: (s: string) => string;
   bold: (s: string) => string;

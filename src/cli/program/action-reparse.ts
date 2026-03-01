@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Command } from "commander";
 import { buildParseArgv } from "../argv.js";
 import { resolveActionArgs } from "./helpers.js";

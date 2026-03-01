@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Audit what can spend money, which keys are used, and how to view usage"
 read_when:

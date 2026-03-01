@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { ChannelType } from "@buape/carbon";
 import { beforeEach, describe, expect, it } from "vitest";
 import {

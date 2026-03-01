@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { extractErrorCode, formatErrorMessage } from "../infra/errors.js";
 
 export type PwAiModule = typeof import("./pw-ai.js");

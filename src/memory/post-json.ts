@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SsrFPolicy } from "../infra/net/ssrf.js";
 import { withRemoteHttpResponse } from "./remote-http.js";
 

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs/promises";
 import os from "node:os";
 import { isNotFoundPathError } from "./path-guards.js";

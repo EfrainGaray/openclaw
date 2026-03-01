@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Bun workflow (experimental): installs and gotchas vs pnpm"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const DEFAULT_ONCHAR_PREFIXES = [">", "!"];
 
 export function resolveOncharPrefixes(prefixes: string[] | undefined): string[] {

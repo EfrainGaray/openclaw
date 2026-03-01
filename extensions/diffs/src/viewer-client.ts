@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { FileDiff, preloadHighlighter } from "@pierre/diffs";
 import type {
   FileContents,

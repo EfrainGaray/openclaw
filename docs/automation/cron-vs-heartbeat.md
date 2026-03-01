@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Guidance for choosing between heartbeat and cron jobs for automation"
 read_when:

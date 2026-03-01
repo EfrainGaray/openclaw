@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { defineConfig } from "vitest/config";
 
 // Node-only tests for pure logic (no Playwright/browser dependency).

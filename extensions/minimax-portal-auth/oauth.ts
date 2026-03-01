@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 
 export type MiniMaxRegion = "cn" | "global";

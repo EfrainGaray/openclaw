@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Qwen OAuth (free tier) in OpenClaw"
 read_when:

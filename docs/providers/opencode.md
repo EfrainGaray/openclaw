@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use OpenCode Zen (curated models) with OpenClaw"
 read_when:

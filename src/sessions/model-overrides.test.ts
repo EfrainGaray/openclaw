@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import type { SessionEntry } from "../config/sessions.js";
 import { applyModelOverrideToSessionEntry } from "./model-overrides.js";

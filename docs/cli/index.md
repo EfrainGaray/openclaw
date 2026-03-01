@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw CLI reference for `openclaw` commands, subcommands, and options"
 read_when:

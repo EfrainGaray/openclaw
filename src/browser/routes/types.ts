@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type BrowserRequest = {
   params: Record<string, string>;
   query: Record<string, unknown>;

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "What the OpenClaw system prompt contains and how it is assembled"
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "macOS permission persistence (TCC) and signing requirements"
 read_when:

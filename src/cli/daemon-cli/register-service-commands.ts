@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Command } from "commander";
 import { inheritOptionFromParent } from "../command-options.js";
 import {

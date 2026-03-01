@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseSlackTarget } from "../../../slack/targets.js";
 
 export function normalizeSlackMessagingTarget(raw: string): string | undefined {

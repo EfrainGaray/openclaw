@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SessionState } from "../logging/diagnostic-session-state.js";
 
 // Exponential backoff schedule for command polling

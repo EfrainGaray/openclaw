@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   buildAgentMainSessionKey,
   DEFAULT_AGENT_ID,

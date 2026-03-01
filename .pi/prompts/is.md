@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Analyze GitHub issues (bugs or feature requests)
 ---

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs/promises";
 import { createServer } from "node:net";
 import path from "node:path";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Configuration overview: common tasks, quick setup, and links to the full reference"
 read_when:

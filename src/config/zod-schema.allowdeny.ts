@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { z } from "zod";
 
 const AllowDenyActionSchema = z.union([z.literal("allow"), z.literal("deny")]);

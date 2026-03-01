@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const maskApiKey = (value: string): string => {
   const trimmed = value.trim();
   if (!trimmed) {

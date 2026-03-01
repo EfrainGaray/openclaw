@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type MapConfig = {
   ensureLogins?: string[];
   displayName?: Record<string, string>;

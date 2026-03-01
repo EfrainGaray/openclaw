@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { API_CONSTANTS } from "grammy";
 
 type TelegramUpdateType = (typeof API_CONSTANTS.ALL_UPDATE_TYPES)[number];

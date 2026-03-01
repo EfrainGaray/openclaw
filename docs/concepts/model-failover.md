@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How OpenClaw rotates auth profiles and falls back across models"
 read_when:

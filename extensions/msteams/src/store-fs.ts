@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import { readJsonFileWithFallback, writeJsonFileAtomically } from "openclaw/plugin-sdk";
 import { withFileLock as withPathLock } from "./file-lock.js";

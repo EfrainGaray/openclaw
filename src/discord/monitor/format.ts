@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Guild, User } from "@buape/carbon";
 
 export function resolveDiscordSystemLocation(params: {

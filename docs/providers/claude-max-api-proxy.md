@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Claude Max/Pro subscription as an OpenAI-compatible API endpoint"
 read_when:

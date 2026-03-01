@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { html, nothing } from "lit";
 import { formatRelativeTimestamp } from "../format.ts";
 import {

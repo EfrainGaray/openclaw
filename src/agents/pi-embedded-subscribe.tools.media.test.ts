@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { extractToolResultMediaPaths } from "./pi-embedded-subscribe.tools.js";
 

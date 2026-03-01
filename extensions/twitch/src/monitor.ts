@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Twitch message monitor - processes incoming messages and routes to agents.
  *

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "LINE Messaging API plugin setup, config, and usage"
 read_when:

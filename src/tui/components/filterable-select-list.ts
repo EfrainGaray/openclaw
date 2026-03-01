@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Component } from "@mariozechner/pi-tui";
 import {
   Input,

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function readAccessToken(value: unknown): string | null {
   if (typeof value === "string") {
     return value;

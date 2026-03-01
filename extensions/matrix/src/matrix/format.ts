@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import MarkdownIt from "markdown-it";
 
 const md = new MarkdownIt({

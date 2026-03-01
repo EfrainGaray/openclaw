@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 import argparse
 import base64
 import datetime as dt

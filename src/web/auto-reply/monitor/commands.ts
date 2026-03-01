@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function isStatusCommand(body: string) {
   const trimmed = body.trim().toLowerCase();
   if (!trimmed) {

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "JSON-only LLM tasks for workflows (optional plugin tool)"
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How the macOS app reports gateway/Baileys health states"
 read_when:

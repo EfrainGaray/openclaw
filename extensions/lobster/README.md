@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Lobster (plugin)
 
 Adds the `lobster` agent tool as an **optional** plugin tool.

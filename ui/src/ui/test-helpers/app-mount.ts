@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterEach, beforeEach } from "vitest";
 import "../app.ts";
 import type { OpenClawApp } from "../app.ts";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 function normalizeConversationId(value: unknown): string | undefined {
   if (typeof value !== "string") {
     return undefined;

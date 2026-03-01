@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GroupPolicy } from "./types.base.js";
 
 export type RuntimeGroupPolicyResolution = {

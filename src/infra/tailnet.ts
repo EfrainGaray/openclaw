@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import { isIpInCidr } from "../shared/net/ip.js";
 

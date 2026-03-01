@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Agent bootstrapping ritual that seeds the workspace and identity files"
 read_when:

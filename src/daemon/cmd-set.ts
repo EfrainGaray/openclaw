@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type CmdSetAssignment = { key: string; value: string };
 
 export function assertNoCmdLineBreak(value: string, field: string): void {

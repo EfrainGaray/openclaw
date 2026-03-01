@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { EmbeddedRunAttemptResult } from "./run/types.js";
 
 export const DEFAULT_OVERFLOW_ERROR_MESSAGE =

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Changelog
 
 ## 0.2.0 — 2025-12-23

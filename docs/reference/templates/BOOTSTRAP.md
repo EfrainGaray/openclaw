@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "BOOTSTRAP.md Template"
 summary: "First-run ritual for new agents"

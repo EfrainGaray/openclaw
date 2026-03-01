@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentEventPayload } from "../infra/agent-events.js";
 
 export function resolveAssistantStreamDeltaText(evt: AgentEventPayload): string {

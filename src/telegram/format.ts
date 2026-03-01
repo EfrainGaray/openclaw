@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { MarkdownTableMode } from "../config/types.base.js";
 import {
   chunkMarkdownIR,

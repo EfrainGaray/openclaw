@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 在 macOS/iOS 上调试 Bonjour 设备发现问题时

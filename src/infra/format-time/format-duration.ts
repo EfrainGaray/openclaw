@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type FormatDurationSecondsOptions = {
   decimals?: number;
   unit?: "s" | "seconds";

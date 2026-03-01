@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Venice AI privacy-focused models in OpenClaw"
 read_when:

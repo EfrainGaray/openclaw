@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Amazon Bedrock (Converse API) models with OpenClaw"
 read_when:

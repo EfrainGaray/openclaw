@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import type { NormalizedAllowFrom } from "./bot-access.js";
 import { evaluateTelegramGroupBaseAccess } from "./group-access.js";

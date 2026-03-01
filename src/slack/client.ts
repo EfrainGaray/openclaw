@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { type RetryOptions, type WebClientOptions, WebClient } from "@slack/web-api";
 
 export const SLACK_DEFAULT_RETRY_OPTIONS: RetryOptions = {

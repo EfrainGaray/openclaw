@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   NODE_SERVICE_KIND,
   NODE_SERVICE_MARKER,

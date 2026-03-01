@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Synthetic's Anthropic-compatible API in OpenClaw"
 read_when:

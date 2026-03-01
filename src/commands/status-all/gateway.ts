@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs/promises";
 
 export async function readFileTailLines(filePath: string, maxLines: number): Promise<string[]> {

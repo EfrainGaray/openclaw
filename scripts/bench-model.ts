@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { completeSimple, getModel, type Model } from "@mariozechner/pi-ai";
 
 type Usage = {

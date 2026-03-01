@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 @file:Suppress("DEPRECATION")
 
 package ai.openclaw.android

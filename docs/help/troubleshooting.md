@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Symptom first troubleshooting hub for OpenClaw"
 read_when:

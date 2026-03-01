@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { NormalizedUsage } from "../agents/usage.js";
 
 export type CostBreakdown = {

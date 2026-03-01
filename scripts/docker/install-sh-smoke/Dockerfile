@@ -1,3 +1,4 @@
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 FROM node:22-bookworm-slim@sha256:3cfe526ec8dd62013b8843e8e5d4877e297b886e5aace4a59fec25dc20736e45
 
 RUN set -eux; \

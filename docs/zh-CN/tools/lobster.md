@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Typed workflow runtime for OpenClaw — composable pipelines with approval gates.
 read_when:

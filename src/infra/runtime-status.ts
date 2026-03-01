@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type RuntimeStatusFormatInput = {
   status?: string;
   pid?: number;

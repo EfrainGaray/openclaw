@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "iOS node app: connect to the Gateway, pairing, canvas, and troubleshooting"
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Integrated Tailscale Serve/Funnel for the Gateway dashboard"
 read_when:

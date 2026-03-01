@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Where OpenClaw loads environment variables and the precedence order"
 read_when:

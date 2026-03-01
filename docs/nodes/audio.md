@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How inbound audio/voice notes are downloaded, transcribed, and injected into replies"
 read_when:

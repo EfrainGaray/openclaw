@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function readString(
   meta: Record<string, unknown> | null | undefined,
   keys: string[],

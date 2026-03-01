@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it, vi, afterEach } from "vitest";
 import { refreshQwenPortalCredentials } from "./qwen-portal-oauth.js";
 

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Network hub: gateway surfaces, pairing, discovery, and security"
 read_when:

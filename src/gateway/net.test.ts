@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {

@@ -1,4 +1,5 @@
 #!/usr/bin/env tsx
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Copy HOOK.md files from src/hooks/bundled to dist/bundled
  */

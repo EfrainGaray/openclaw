@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type PortListener = {
   pid?: number;
   ppid?: number;

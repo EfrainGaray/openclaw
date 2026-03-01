@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 package ai.openclaw.android.ui.chat
 
 import android.content.ContentResolver

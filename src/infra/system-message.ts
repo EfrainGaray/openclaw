@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const SYSTEM_MARK = "⚙️";
 
 function normalizeSystemText(value: string): string {

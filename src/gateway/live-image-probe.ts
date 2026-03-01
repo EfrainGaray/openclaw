@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { encodePngRgba, fillPixel } from "../media/png-encode.js";
 
 const GLYPH_ROWS_5X7: Record<string, number[]> = {

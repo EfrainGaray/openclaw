@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { resolveRuntimeGroupPolicy } from "./runtime-group-policy.js";
 import type { GroupPolicy } from "./types.base.js";
 

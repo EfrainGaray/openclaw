@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Nextcloud Talk support status, capabilities, and configuration"
 read_when:

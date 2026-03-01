@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Google Gemini CLI Auth (OpenClaw plugin)
 
 OAuth provider plugin for **Gemini CLI** (Google Code Assist).

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { EventEmitter } from "node:events";
 import { logVerbose } from "../globals.js";
 import type { RuntimeEnv } from "../runtime.js";

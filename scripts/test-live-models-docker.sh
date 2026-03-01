@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

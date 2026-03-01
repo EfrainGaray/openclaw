@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it, test } from "vitest";
 import { extractTextFromChatContent } from "./chat-content.js";
 import {

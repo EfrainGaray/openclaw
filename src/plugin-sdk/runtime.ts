@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { format } from "node:util";
 import type { RuntimeEnv } from "../runtime.js";
 

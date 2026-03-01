@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createTempHomeEnv } from "../test-utils/temp-home.js";
 
 export async function withTempHome<T>(

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ChatType = "direct" | "group" | "channel";
 
 export function normalizeChatType(raw?: string): ChatType | undefined {

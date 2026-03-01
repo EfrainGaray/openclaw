@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type SessionStateValue = "idle" | "processing" | "waiting";
 
 export type SessionState = {

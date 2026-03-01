@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { normalizeDiscordMessagingTarget } from "../channels/plugins/normalize/discord.js";
 import type { OpenClawConfig } from "../config/config.js";

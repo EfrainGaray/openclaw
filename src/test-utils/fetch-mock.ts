@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type FetchMock = (input: RequestInfo | URL, init?: RequestInit) => Promise<Response>;
 
 type FetchPreconnectOptions = {

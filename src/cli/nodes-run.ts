@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseTimeoutMs } from "./parse-timeout.js";
 
 export function parseEnvPairs(pairs: unknown): Record<string, string> | undefined {

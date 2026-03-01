@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 set -euo pipefail
 
 # Build and bundle OpenClaw into a minimal .app we can open.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type TranslationMap = { [key: string]: string | TranslationMap };
 
 export type Locale = "en" | "zh-CN" | "zh-TW" | "pt-BR" | "de";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { usageStylesPart1 } from "./usage-styles/usageStyles-part1.ts";
 import { usageStylesPart2 } from "./usage-styles/usageStyles-part2.ts";
 import { usageStylesPart3 } from "./usage-styles/usageStyles-part3.ts";

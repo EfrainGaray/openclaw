@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你想让 OpenClaw 在云 VPS 上 24/7 运行（而不是你的笔记本电脑）

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Streaming + chunking behavior (block replies, channel preview streaming, mode mapping)"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GatewayClient } from "./server-methods/types.js";
 
 export type ControlPlaneActor = {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type EmbeddingBatchOutputLine = {
   custom_id?: string;
   error?: { message?: string };

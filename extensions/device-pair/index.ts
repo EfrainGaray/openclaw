@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import type { OpenClawPluginApi } from "openclaw/plugin-sdk";
 import {

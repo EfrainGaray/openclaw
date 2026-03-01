@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SubagentRunRecord } from "../../../agents/subagent-registry.js";
 import {
   extractAssistantText,

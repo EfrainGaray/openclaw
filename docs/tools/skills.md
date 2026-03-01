@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Skills: managed vs workspace, gating rules, and config/env wiring"
 read_when:

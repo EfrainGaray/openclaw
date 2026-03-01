@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # 🦞 OpenClaw — Personal AI Assistant
 
 <p align="center">

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import crypto from "node:crypto";
 
 export function sha256HexPrefix(value: string, len = 12): string {

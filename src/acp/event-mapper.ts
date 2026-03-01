@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ContentBlock, ImageContent, ToolKind } from "@agentclientprotocol/sdk";
 
 export type GatewayAttachment = {

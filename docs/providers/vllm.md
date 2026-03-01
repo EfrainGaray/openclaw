@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Run OpenClaw with vLLM (OpenAI-compatible local server)"
 read_when:

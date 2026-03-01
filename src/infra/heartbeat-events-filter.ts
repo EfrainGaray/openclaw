@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { HEARTBEAT_TOKEN } from "../auto-reply/tokens.js";
 
 // Build a dynamic prompt for cron events by embedding the actual event content.

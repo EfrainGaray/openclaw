@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Menu bar icon states and animations for OpenClaw on macOS"
 read_when:

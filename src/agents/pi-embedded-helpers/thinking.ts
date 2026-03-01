@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeThinkLevel, type ThinkLevel } from "../../auto-reply/thinking.js";
 
 function extractSupportedValues(raw: string): string[] {

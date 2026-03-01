@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 """
 Tests for model_usage helpers.
 """

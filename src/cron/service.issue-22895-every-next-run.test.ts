@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { computeJobNextRunAtMs } from "./service/jobs.js";
 import type { CronJob } from "./types.js";

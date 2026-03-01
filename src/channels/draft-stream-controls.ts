@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createDraftStreamLoop } from "./draft-stream-loop.js";
 
 export type FinalizableDraftStreamState = {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { ProxyAgent, fetch as undiciFetch } from "undici";
 
 export function makeProxyFetch(proxyUrl: string): typeof fetch {

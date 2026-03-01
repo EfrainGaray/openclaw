@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Apple device identifier mappings
 
 This directory includes model identifier → human-readable name mappings derived from the open-source project:

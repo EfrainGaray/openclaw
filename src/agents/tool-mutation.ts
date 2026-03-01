@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const MUTATING_TOOL_NAMES = new Set([
   "write",
   "edit",

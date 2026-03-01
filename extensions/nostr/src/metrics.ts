@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Comprehensive metrics system for Nostr bus observability.
  * Provides clear insight into what's happening with events, relays, and operations.

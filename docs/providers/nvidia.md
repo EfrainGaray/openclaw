@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use NVIDIA's OpenAI-compatible API in OpenClaw"
 read_when:

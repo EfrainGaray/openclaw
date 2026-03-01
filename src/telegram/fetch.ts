@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import * as dns from "node:dns";
 import * as net from "node:net";
 import { Agent, setGlobalDispatcher } from "undici";

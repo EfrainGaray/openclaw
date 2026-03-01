@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Sandbox security validation — blocks dangerous Docker configurations.
  *

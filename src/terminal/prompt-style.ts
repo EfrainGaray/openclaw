@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isRich, theme } from "./theme.js";
 
 export const stylePromptMessage = (message: string): string =>

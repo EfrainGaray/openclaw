@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { listChannelPlugins } from "../../channels/plugins/index.js";
 import {
   ErrorCodes,

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { setTimeout as delay } from "node:timers/promises";
 
 export type BackoffPolicy = {

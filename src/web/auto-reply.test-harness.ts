@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import "./test-helpers.js";
 import fs from "node:fs/promises";
 import os from "node:os";

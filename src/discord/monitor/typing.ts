@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Client } from "@buape/carbon";
 
 export async function sendTyping(params: { client: Client; channelId: string }) {

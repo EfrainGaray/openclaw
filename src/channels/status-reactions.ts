@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Channel-agnostic status reaction controller.
  * Provides a unified interface for displaying agent status via message reactions.

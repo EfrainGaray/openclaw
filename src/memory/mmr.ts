@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Maximal Marginal Relevance (MMR) re-ranking algorithm.
  *

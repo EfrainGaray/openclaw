@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type CronConfig = {
   enabled?: boolean;
   store?: string;

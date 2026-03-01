@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when: Connecting the macOS app to a remote gateway over SSH
 summary: OpenClaw.app 连接远程 Gateway 网关的 SSH 隧道设置

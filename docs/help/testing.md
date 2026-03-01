@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Testing kit: unit/e2e/live suites, Docker runners, and what each test covers"
 read_when:

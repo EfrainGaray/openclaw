@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Scan for orphaned coding agent processes after a gateway restart.
 #
 # Background coding agents (Claude Code, Codex CLI) spawned by the gateway

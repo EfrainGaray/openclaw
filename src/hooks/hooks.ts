@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export * from "./internal-hooks.js";
 
 export type HookEventType = import("./internal-hooks.js").InternalHookEventType;

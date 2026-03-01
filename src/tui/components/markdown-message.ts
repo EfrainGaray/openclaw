@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Container, Markdown, Spacer } from "@mariozechner/pi-tui";
 import { markdownTheme } from "../theme/theme.js";
 

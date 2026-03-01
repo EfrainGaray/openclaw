@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type InstallMode = "install" | "update";
 
 export type InstallModeOptions<TLogger> = {

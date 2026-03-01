@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw Security & Trust
 
 **Live:** [trust.openclaw.ai](https://trust.openclaw.ai)

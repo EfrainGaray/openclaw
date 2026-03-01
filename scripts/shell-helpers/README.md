@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # ClawDock <!-- omit in toc -->
 
 Stop typing `docker-compose` commands. Just type `clawdock-start`.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WebClient } from "@slack/web-api";
 import { isRecord } from "../utils.js";
 import { createSlackWebClient } from "./client.js";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { ChannelType } from "@buape/carbon";
 import { describe, it, expect, vi } from "vitest";
 import { maybeCreateDiscordAutoThread } from "./threading.js";

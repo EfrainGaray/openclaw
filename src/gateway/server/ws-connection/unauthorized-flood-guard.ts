@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { ErrorCodes, type ErrorShape } from "../../protocol/index.js";
 
 export type UnauthorizedFloodGuardOptions = {

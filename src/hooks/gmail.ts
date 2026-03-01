@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { randomBytes } from "node:crypto";
 import {
   type OpenClawConfig,

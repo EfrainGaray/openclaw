@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it, vi } from "vitest";
 import { logVerbose } from "../../globals.js";
 import { sleep } from "../../utils.js";

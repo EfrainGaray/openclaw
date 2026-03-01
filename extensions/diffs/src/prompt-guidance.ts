@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const DIFFS_AGENT_GUIDANCE = [
   "When you need to show edits as a real diff, prefer the `diffs` tool instead of writing a manual summary.",
   "The `diffs` tool accepts either `before` + `after` text, or a unified `patch` string.",

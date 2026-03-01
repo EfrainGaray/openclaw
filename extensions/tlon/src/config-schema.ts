@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { buildChannelConfigSchema } from "openclaw/plugin-sdk";
 import { z } from "zod";
 

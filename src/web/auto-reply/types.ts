@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { monitorWebInbox } from "../inbound.js";
 import type { ReconnectPolicy } from "../reconnect.js";
 

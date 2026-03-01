@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isTelegramVoiceCompatibleAudio } from "../media/audio.js";
 
 export function resolveTelegramVoiceDecision(opts: {

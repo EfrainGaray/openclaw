@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { formatRemainingShort } from "../../agents/auth-health.js";
 import {
   type AuthProfileStore,

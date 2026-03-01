@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # AGENTS.md - zh-CN 文档翻译工作区
 
 ## Read When

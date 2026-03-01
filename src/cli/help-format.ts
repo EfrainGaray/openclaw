@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { theme } from "../terminal/theme.js";
 
 export type HelpExample = readonly [command: string, description: string];

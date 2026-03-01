@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Activity, UpdatePresenceData } from "@buape/carbon/gateway";
 import type { DiscordAccountConfig } from "../../config/config.js";
 

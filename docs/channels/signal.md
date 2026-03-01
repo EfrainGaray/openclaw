@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Signal support via signal-cli (JSON-RPC + SSE), setup paths, and number model"
 read_when:

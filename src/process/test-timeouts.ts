@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const PROCESS_TEST_TIMEOUT_MS = {
   tiny: 25,
   short: 100,

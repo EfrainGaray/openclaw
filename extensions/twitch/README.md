@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # @openclaw/twitch
 
 Twitch channel plugin for OpenClaw.

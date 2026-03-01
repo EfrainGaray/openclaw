@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Remote access using SSH tunnels (Gateway WS) and tailnets"
 read_when:

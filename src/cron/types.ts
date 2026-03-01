@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelId } from "../channels/plugins/types.js";
 
 export type CronSchedule =

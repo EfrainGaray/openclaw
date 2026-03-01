@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it, vi } from "vitest";
 import { readConfigFileSnapshot, writeConfigFile } from "./doctor.e2e-harness.js";
 

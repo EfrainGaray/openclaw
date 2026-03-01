@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 设计超越每日 Markdown 日志的工作区记忆（~/.openclaw/workspace）

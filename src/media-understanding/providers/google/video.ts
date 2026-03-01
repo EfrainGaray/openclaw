@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { VideoDescriptionRequest, VideoDescriptionResult } from "../../types.js";
 import { generateGeminiInlineDataText } from "./inline-data.js";
 

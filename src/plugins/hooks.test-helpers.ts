@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { PluginRegistry } from "./registry.js";
 
 export function createMockPluginRegistry(

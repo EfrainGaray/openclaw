@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "node-llama-cpp" {
   export enum LlamaLogLevel {
     error = 0,

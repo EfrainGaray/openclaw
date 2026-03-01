@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Model providers (LLMs) supported by OpenClaw"
 read_when:

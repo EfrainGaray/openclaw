@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import AppKit
 
 let canvasWindowLogger = Logger(subsystem: "ai.openclaw", category: "Canvas")

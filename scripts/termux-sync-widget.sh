@@ -1,4 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # OpenClaw OAuth Sync Widget
 # Syncs Claude Code tokens to OpenClaw on l36 server
 # Place in ~/.shortcuts/ on phone for Termux:Widget

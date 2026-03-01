@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { MessageFlags } from "discord-api-types/v10";
 import { describe, expect, it, beforeEach } from "vitest";
 import {

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Pi Development Workflow"
 summary: "Developer workflow for Pi integration: build, test, and live validation"

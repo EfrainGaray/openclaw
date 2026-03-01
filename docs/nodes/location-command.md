@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Location command for nodes (location.get), permission modes, and background behavior"
 read_when:

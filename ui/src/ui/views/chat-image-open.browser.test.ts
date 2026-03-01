@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { mountApp, registerAppMountHooks } from "../test-helpers/app-mount.ts";
 

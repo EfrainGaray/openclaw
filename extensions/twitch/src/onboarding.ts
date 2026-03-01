@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Twitch onboarding adapter for CLI setup wizard.
  */

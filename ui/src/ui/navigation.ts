@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { t } from "../i18n/index.ts";
 import type { IconName } from "./icons.js";
 

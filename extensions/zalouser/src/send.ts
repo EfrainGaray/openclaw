@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { runZca } from "./zca.js";
 
 export type ZalouserSendOptions = {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SystemRunApprovalPlanV2 } from "./exec-approvals.js";
 import { normalizeSystemRunApprovalPlanV2 } from "./system-run-approval-binding.js";
 import { formatExecCommand, resolveSystemRunCommand } from "./system-run-command.js";

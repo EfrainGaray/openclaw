@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Feishu Streaming Card - Card Kit streaming API for real-time text output
  */

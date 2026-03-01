@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Utility for checking AbortSignal state and throwing a standard AbortError.
  */

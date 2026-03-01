@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import sharp from "sharp";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 

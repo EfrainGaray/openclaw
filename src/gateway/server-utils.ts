@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { defaultVoiceWakeTriggers } from "../infra/voicewake.js";
 
 export function normalizeVoiceWakeTriggers(input: unknown): string[] {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function escapeSlackMrkdwn(value: string): string {
   return value
     .replaceAll("\\", "\\\\")

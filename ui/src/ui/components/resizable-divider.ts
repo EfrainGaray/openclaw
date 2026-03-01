@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { LitElement, css, nothing } from "lit";
 import { customElement, property } from "lit/decorators.js";
 

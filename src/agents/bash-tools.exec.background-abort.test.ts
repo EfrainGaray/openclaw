@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterEach, expect, test } from "vitest";
 import {
   getFinishedSession,

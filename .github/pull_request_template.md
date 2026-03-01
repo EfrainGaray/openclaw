@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ## Summary
 
 Describe the problem and fix in 2–5 bullets:

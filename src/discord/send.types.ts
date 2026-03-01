@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { RequestClient } from "@buape/carbon";
 import type { RetryConfig } from "../infra/retry.js";
 

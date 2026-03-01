@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: eightctl
 description: Control Eight Sleep pods (status, temperature, alarms, schedules).

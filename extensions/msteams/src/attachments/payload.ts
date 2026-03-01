@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { buildMediaPayload } from "openclaw/plugin-sdk";
 
 export function buildMSTeamsMediaPayload(

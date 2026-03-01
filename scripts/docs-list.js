@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";

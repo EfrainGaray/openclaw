@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHmac } from "node:crypto";
 import { loadConfig } from "../config/config.js";
 

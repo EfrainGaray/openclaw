@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { appendInjectedAssistantMessageToTranscript } from "./chat-transcript-inject.js";

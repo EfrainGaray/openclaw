@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const warningFilterKey = Symbol.for("openclaw.warning-filter");
 
 export type ProcessWarning = {

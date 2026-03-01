@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function hasLegacyDeliveryHints(payload: Record<string, unknown>) {
   if (typeof payload.deliver === "boolean") {
     return true;

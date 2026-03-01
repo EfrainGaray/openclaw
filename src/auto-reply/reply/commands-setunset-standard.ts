@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseSlashCommandWithSetUnset } from "./commands-setunset.js";
 
 export function parseStandardSetUnsetSlashCommand<T>(params: {

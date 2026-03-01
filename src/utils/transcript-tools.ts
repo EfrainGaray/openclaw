@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type ToolResultCounts = {
   total: number;
   errors: number;

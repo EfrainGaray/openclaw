@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { render } from "lit";
 import { describe, expect, it, vi } from "vitest";
 import { renderConfig } from "./config.ts";

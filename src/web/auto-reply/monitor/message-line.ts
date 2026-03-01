@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { resolveMessagePrefix } from "../../../agents/identity.js";
 import { formatInboundEnvelope, type EnvelopeFormatOptions } from "../../../auto-reply/envelope.js";
 import type { loadConfig } from "../../../config/config.js";

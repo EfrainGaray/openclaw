@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { vi } from "vitest";
 import type { ModelDefinitionConfig } from "../../config/types.js";
 import { discoverModels } from "../pi-model-discovery.js";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Twitch resolver adapter for channel/user name resolution.
  *

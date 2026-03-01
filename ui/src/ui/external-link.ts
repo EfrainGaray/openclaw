@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const REQUIRED_EXTERNAL_REL_TOKENS = ["noopener", "noreferrer"] as const;
 
 export const EXTERNAL_LINK_TARGET = "_blank";

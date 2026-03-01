@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { spawn } from "node:child_process";
 import http from "node:http";
 import { URL } from "node:url";

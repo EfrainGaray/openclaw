@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { escapeRegExp } from "../utils.js";
 /**
  * Convert standard Markdown formatting to WhatsApp-compatible markup.

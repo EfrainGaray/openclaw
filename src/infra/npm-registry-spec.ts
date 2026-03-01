@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function validateRegistryNpmSpec(rawSpec: string): string | null {
   const spec = rawSpec.trim();
   if (!spec) {

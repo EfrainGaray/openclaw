@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Debugging tools: watch mode, raw model streams, and tracing reasoning leakage"
 read_when:

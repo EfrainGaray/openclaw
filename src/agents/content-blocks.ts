@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function collectTextContentBlocks(content: unknown): string[] {
   if (!Array.isArray(content)) {
     return [];

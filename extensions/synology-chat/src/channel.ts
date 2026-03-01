@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Synology Chat Channel Plugin for OpenClaw.
  *

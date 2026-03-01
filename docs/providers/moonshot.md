@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Configure Moonshot K2 vs Kimi Coding (separate providers + keys)"
 read_when:

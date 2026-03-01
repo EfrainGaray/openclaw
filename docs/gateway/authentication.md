@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Model authentication: OAuth, API keys, and setup-token"
 read_when:

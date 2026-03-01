@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "osc-progress" {
   export type OscProgressController = {
     setIndeterminate: (label: string) => void;

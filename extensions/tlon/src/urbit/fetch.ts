@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { LookupFn, SsrFPolicy } from "openclaw/plugin-sdk";
 import { fetchWithSsrFGuard } from "openclaw/plugin-sdk";
 import { validateUrbitBaseUrl } from "./base-url.js";

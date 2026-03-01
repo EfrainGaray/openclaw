@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { formatTimeAgo } from "../../infra/format-time/format-relative.ts";
 import { renderTable } from "../../terminal/table.js";
 import type { PendingRequest } from "./types.js";

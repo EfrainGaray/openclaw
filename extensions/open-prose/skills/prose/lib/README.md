@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenProse Standard Library
 
 Core programs that ship with OpenProse. Production-quality, well-tested programs for common tasks.

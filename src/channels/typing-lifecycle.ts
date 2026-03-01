@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type AsyncTick = () => Promise<void> | void;
 
 export type TypingKeepaliveLoop = {

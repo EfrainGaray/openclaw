@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GroupPolicy, SenderGroupAccessDecision } from "openclaw/plugin-sdk";
 import {
   evaluateSenderGroupAccess,

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeGroupActivation } from "../../../auto-reply/group-activation.js";
 import type { loadConfig } from "../../../config/config.js";
 import {

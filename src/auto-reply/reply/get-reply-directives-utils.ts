@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { InlineDirectives } from "./directive-handling.js";
 
 const CLEARED_EXEC_FIELDS = {

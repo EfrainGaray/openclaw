@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Logging overview: file logs, console output, CLI tailing, and the Control UI"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { expect, it } from "vitest";
 
 type ResolveTargetMode = "explicit" | "implicit" | "heartbeat";

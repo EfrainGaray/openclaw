@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import process from "node:process";
 import { Command } from "commander";
 import { beforeEach, describe, expect, it, vi } from "vitest";

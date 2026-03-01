@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Run OpenClaw through LiteLLM Proxy for unified model access and cost tracking"
 read_when:

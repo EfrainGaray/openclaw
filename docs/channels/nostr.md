@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Nostr DM channel via NIP-04 encrypted messages"
 read_when:

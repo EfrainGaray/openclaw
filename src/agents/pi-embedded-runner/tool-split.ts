@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentTool } from "@mariozechner/pi-agent-core";
 import { toToolDefinitions } from "../pi-tool-definition-adapter.js";
 

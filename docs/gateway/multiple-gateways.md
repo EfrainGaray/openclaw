@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Run multiple OpenClaw Gateways on one host (isolation, ports, and profiles)"
 read_when:

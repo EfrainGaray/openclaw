@@ -1,3 +1,4 @@
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # OpenClaw Fly.io PRIVATE deployment configuration
 # Use this template for hardened deployments with no public IP exposure.
 #

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { theme } from "./theme.js";
 
 export function styleHealthChannelLine(line: string, rich: boolean): string {

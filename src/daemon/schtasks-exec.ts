@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { execFileUtf8 } from "./exec-file.js";
 
 export async function execSchtasks(

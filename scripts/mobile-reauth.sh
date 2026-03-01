@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Mobile-friendly Claude Code re-authentication
 # Designed for use via SSH from Termux
 #

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: imsg
 description: iMessage/SMS CLI for listing chats, history, and sending messages via Messages.app.

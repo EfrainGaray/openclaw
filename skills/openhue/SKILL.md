@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: openhue
 description: Control Philips Hue lights and scenes via the OpenHue CLI.

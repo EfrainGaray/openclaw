@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WebhookRequestBody } from "@line/bot-sdk";
 
 export function parseLineWebhookBody(rawBody: string): WebhookRequestBody | null {

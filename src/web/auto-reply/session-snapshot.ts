@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { loadConfig } from "../../config/config.js";
 import {
   evaluateSessionFreshness,

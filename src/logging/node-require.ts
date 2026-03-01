@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function resolveNodeRequireFromMeta(
   metaUrl: string,
 ): ((id: string) => NodeJS.Require) | null {

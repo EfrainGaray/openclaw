@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Synology Chat webhook setup and OpenClaw config"
 read_when:

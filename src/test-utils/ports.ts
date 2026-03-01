@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createServer } from "node:net";
 import { isMainThread, threadId } from "node:worker_threads";
 

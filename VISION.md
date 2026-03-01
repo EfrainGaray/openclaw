@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ## OpenClaw Vision
 
 OpenClaw is the AI that actually does things.

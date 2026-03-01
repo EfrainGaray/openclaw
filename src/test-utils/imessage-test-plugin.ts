@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { imessageOutbound } from "../channels/plugins/outbound/imessage.js";
 import type { ChannelOutboundAdapter, ChannelPlugin } from "../channels/plugins/types.js";
 import { normalizeIMessageHandle } from "../imessage/targets.js";

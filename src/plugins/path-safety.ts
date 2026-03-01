@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import { isPathInside as isBoundaryPathInside } from "../infra/path-guards.js";
 

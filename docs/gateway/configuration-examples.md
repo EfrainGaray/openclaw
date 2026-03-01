@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Schema-accurate configuration examples for common OpenClaw setups"
 read_when:

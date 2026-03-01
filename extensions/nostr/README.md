@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # @openclaw/nostr
 
 Nostr DM channel plugin for OpenClaw using NIP-04 encrypted direct messages.

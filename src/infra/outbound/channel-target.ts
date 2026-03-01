@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { MESSAGE_ACTION_TARGET_MODE } from "./message-action-spec.js";
 
 export const CHANNEL_TARGET_DESCRIPTION =

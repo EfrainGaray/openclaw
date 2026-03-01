@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Plugin manifest + JSON schema requirements (strict config validation)"
 read_when:

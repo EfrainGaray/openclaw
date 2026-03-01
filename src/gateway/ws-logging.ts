@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type GatewayWsLogStyle = "auto" | "full" | "compact";
 
 let gatewayWsLogStyle: GatewayWsLogStyle = "auto";

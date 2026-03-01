@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { sleep } from "../utils.js";
 
 export type RetryConfig = {

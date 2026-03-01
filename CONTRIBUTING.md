@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Contributing to OpenClaw
 
 Welcome to the lobster tank! 🦞

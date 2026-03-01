@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentTool } from "@mariozechner/pi-agent-core";
 
 export function buildToolSummaryMap(tools: AgentTool[]): Record<string, string> {

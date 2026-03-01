@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 #if DEBUG
 extension CronJobEditor {
     mutating func exerciseForTesting() {

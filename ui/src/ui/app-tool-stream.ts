@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { truncateText } from "./format.ts";
 
 const TOOL_STREAM_LIMIT = 50;

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AnyAgentTool, OpenClawPluginApi } from "openclaw/plugin-sdk";
 
 type ToolContextLike = {

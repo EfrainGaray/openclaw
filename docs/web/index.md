@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Gateway web surfaces: Control UI, bind modes, and security"
 read_when:

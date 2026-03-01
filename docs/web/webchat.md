@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Loopback WebChat static host and Gateway WS usage for chat UI"
 read_when:

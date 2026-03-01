@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Server } from "node:http";
 import express from "express";
 import { loadConfig } from "../config/config.js";

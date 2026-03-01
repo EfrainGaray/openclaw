@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   createLoggerBackedRuntime,
   GROUP_POLICY_BLOCKED_LABEL,

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenProse (plugin)
 
 Adds the OpenProse skill pack and `/prose` slash command.

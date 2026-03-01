@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 package ai.openclaw.android.ui
 
 import java.util.Base64

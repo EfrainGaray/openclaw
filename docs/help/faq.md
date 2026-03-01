@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Frequently asked questions about OpenClaw setup, configuration, and usage"
 read_when:

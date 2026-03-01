@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Rootless OpenClaw in Podman: run after one-time setup.
 #
 # One-time setup (from repo root): ./setup-podman.sh

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Genkit Eval Framework for UI generation
 
 This is for evaluating A2UI (v0.9) against various LLMs.

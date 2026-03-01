@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Global voice wake words (Gateway-owned) and how they sync across nodes"
 read_when:

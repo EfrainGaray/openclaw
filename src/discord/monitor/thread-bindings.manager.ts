@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Routes } from "discord-api-types/v10";
 import { logVerbose } from "../../globals.js";
 import {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import { sameFileIdentity as hasSameFileIdentity } from "./file-identity.js";
 

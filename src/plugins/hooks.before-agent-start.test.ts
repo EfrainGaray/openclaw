@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Layer 1: Hook Merger Tests for before_agent_start
  *

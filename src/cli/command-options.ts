@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Command } from "commander";
 
 export function hasExplicitOptions(command: Command, names: readonly string[]): boolean {

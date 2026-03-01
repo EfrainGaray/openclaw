@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ChannelMatchSource = "direct" | "parent" | "wildcard";
 
 export type ChannelEntryMatch<T> = {

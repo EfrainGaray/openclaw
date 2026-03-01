@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentModelConfig } from "./types.agents-shared.js";
 
 type AgentModelListLike = {

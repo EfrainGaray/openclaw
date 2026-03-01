@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Message flow, sessions, queueing, and reasoning visibility"
 read_when:

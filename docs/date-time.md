@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Date and time handling across envelopes, prompts, tools, and connectors"
 read_when:

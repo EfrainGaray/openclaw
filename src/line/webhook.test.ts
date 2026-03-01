@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import crypto from "node:crypto";
 import type { WebhookRequestBody } from "@line/bot-sdk";
 import { describe, expect, it, vi } from "vitest";

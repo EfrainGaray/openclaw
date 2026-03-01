@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const IRC_FIELD_LABELS: Record<string, string> = {
   "channels.irc": "IRC",
   "channels.irc.dmPolicy": "IRC DM Policy",

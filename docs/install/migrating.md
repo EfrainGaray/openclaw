@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Move (migrate) a OpenClaw install from one machine to another"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ServerResponse } from "node:http";
 import { vi } from "vitest";
 

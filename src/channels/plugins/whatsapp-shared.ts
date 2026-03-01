@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { escapeRegExp } from "../../utils.js";
 
 export const WHATSAPP_GROUP_INTRO_HINT =

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Refactor plan: exec host routing, node approvals, and headless runner"
 read_when:

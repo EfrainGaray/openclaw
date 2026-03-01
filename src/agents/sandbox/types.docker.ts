@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SandboxDockerSettings } from "../../config/types.sandbox.js";
 
 type RequiredDockerConfigKeys =

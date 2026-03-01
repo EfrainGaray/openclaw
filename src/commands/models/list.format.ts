@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { colorize, isRich as isRichTerminal, theme } from "../../terminal/theme.js";
 export { maskApiKey } from "../../utils/mask-api-key.js";
 

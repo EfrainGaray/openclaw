@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeProviderId } from "../agents/model-selection.js";
 import type { UsageProviderId } from "./provider-usage.types.js";
 

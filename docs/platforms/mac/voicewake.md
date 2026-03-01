@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Voice wake and push-to-talk modes plus routing details in the mac app"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SkillStatusEntry, SkillStatusReport } from "../agents/skills-status.js";
 import { renderTable } from "../terminal/table.js";
 import { theme } from "../terminal/theme.js";

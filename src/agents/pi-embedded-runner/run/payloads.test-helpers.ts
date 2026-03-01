@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { expect } from "vitest";
 import { buildEmbeddedRunPayloads } from "./payloads.js";
 

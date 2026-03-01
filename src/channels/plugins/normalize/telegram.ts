@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeTelegramLookupTarget, parseTelegramTarget } from "../../../telegram/targets.js";
 
 const TELEGRAM_PREFIX_RE = /^(telegram|tg):/i;

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isBunRuntime, isNodeRuntime } from "../daemon/runtime-binary.js";
 
 const HELP_FLAGS = new Set(["-h", "--help"]);

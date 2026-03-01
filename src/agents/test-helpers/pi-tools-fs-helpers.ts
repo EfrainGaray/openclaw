@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { expect } from "vitest";
 
 type TextResultBlock = { type: string; text?: string };

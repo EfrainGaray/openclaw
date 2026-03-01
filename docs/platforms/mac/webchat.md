@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How the mac app embeds the gateway WebChat and how to debug it"
 read_when:

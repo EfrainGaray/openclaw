@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import * as fs from "node:fs/promises";
 import path from "node:path";
 import JSON5 from "json5";

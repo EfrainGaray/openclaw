@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: gemini
 description: Gemini CLI for one-shot Q&A, summaries, and generation.

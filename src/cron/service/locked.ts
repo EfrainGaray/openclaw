@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { CronServiceState } from "./state.js";
 
 const storeLocks = new Map<string, Promise<void>>();

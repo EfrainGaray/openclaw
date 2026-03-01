@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Message } from "@grammyjs/types";
 import { createDedupeCache } from "../infra/dedupe.js";
 import type { TelegramContext } from "./bot/types.js";

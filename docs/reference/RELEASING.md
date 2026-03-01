@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Release Checklist"
 summary: "Step-by-step release checklist for npm + macOS app"

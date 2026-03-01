@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: voice-call
 description: Start voice calls via the OpenClaw voice-call plugin.

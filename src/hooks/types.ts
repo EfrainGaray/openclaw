@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type HookInstallSpec = {
   id?: string;
   kind: "bundled" | "npm" | "git";

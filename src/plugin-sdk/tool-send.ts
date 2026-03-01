@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function extractToolSend(
   args: Record<string, unknown>,
   expectedAction = "sendMessage",

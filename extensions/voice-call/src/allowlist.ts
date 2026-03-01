@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function normalizePhoneNumber(input?: string): string {
   if (!input) {
     return "";

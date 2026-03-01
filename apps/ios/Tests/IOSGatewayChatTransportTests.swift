@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import OpenClawKit
 import Testing
 @testable import OpenClaw

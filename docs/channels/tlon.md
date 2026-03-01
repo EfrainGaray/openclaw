@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Tlon/Urbit support status, capabilities, and configuration"
 read_when:

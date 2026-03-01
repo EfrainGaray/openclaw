@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { messagingApi } from "@line/bot-sdk";
 import { loadConfig } from "../config/config.js";
 import { logVerbose } from "../globals.js";

@@ -1,4 +1,5 @@
 #!/usr/bin/env bun
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // Manual ACP thread smoke for plain-language routing.
 // Keep this script available for regression/debug validation. Do not delete.
 import { randomUUID } from "node:crypto";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Security module: token validation, rate limiting, input sanitization, user allowlist.
  */

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "PeekabooBridge integration for macOS UI automation"
 read_when:

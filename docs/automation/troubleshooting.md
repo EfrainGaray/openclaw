@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Troubleshoot cron and heartbeat scheduling and delivery"
 read_when:

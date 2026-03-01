@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "WhatsApp channel support, access controls, delivery behavior, and operations"
 read_when:

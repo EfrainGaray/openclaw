@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "AGENTS.md Template"
 summary: "Workspace template for AGENTS.md"

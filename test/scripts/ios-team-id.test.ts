@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { execFileSync } from "node:child_process";
 import { chmodSync } from "node:fs";
 import { mkdir, mkdtemp, writeFile } from "node:fs/promises";

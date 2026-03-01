@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function elide(text?: string, limit = 400) {
   if (!text) {
     return text;

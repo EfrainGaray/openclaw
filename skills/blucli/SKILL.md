@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: blucli
 description: BluOS CLI (blu) for discovery, playback, grouping, and volume.

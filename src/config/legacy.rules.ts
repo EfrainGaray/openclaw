@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { LegacyConfigRule } from "./legacy.shared.js";
 
 function isRecord(value: unknown): value is Record<string, unknown> {

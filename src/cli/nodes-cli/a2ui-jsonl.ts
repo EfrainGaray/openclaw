@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const A2UI_ACTION_KEYS = [
   "beginRendering",
   "surfaceUpdate",

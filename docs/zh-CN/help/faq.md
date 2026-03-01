@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: 关于 OpenClaw 安装、配置和使用的常见问题
 title: 常见问题

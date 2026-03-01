@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { verifyEvent, getPublicKey } from "nostr-tools";
 import { describe, expect, it, vi, beforeEach } from "vitest";
 import type { NostrProfile } from "./config-schema.js";

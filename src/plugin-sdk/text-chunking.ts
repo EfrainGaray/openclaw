@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { chunkTextByBreakResolver } from "../shared/text-chunking.js";
 
 export function chunkTextForOutbound(text: string, limit: number): string[] {

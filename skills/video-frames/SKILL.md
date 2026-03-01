@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: video-frames
 description: Extract frames or short clips from videos using ffmpeg.

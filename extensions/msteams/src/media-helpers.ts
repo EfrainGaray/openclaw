@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * MIME type detection and filename extraction for MSTeams media attachments.
  */

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelMessageActionName } from "./types.js";
 
 export type BlueBubblesActionSpec = {

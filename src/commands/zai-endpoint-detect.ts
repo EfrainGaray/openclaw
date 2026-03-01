@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { fetchWithTimeout } from "../utils/fetch-timeout.js";
 import {
   ZAI_CN_BASE_URL,

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { bindAbortRelay } from "../utils/fetch-timeout.js";
 import type { AnyAgentTool } from "./pi-tools.types.js";
 

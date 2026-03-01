@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { EmbeddingBatchOutputLine } from "./batch-output.js";
 
 export type EmbeddingBatchStatus = {

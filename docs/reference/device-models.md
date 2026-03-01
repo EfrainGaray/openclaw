@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How OpenClaw vendors Apple device model identifiers for friendly names in the macOS app."
 read_when:

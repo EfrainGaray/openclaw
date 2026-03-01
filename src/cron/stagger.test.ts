@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import {
   DEFAULT_TOP_OF_HOUR_STAGGER_MS,

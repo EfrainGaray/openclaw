@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const CHANNEL_MESSAGE_ACTION_NAMES = [
   "send",
   "broadcast",

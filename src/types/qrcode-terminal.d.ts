@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "qrcode-terminal/vendor/QRCode/index.js" {
   const QRCode: unknown;
   export default QRCode;

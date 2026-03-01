@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Terminal UI (TUI): connect to the Gateway from any machine"
 read_when:

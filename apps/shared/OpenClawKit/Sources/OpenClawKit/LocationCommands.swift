@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import Foundation
 
 public enum OpenClawLocationCommand: String, Codable, Sendable {

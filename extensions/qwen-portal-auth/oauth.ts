@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 
 const QWEN_OAUTH_BASE_URL = "https://chat.qwen.ai";

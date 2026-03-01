@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { APIChannel } from "discord-api-types/v10";
 import { Routes } from "discord-api-types/v10";
 import { resolveDiscordRest } from "./send.shared.js";

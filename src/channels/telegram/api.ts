@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export async function fetchTelegramChatId(params: {
   token: string;
   chatId: string;

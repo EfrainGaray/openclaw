@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Qwen OAuth (OpenClaw plugin)
 
 OAuth provider plugin for **Qwen** (free-tier OAuth).

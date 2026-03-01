@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { html, css, LitElement, unsafeCSS } from "lit";
 import { repeat } from "lit/directives/repeat.js";
 import { ContextProvider } from "@lit/context";

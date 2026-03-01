@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你想为 /new、/reset、/stop 和智能体生命周期事件实现事件驱动自动化

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { LookupFn, SsrFPolicy } from "openclaw/plugin-sdk";
 import { UrbitHttpError } from "./errors.js";
 import { urbitFetch } from "./fetch.js";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Page } from "playwright-core";
 import { describe, expect, it, vi } from "vitest";
 import {

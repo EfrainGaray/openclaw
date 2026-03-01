@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeInboundTextNewlines } from "./inbound-text.js";
 
 export function appendUntrustedContext(base: string, untrusted?: string[]): string {

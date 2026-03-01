@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AudioTranscriptionRequest, AudioTranscriptionResult } from "../../types.js";
 import {
   assertOkOrThrowHttpError,

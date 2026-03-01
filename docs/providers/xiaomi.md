@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Xiaomi MiMo (mimo-v2-flash) with OpenClaw"
 read_when:

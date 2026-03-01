@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Channel agnostic session binding architecture and iteration 1 delivery scope"
 read_when:

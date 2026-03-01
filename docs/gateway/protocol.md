@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Gateway WebSocket protocol: handshake, frames, versioning"
 read_when:

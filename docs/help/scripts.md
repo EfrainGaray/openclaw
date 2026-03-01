@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Repository scripts: purpose, scope, and safety notes"
 read_when:

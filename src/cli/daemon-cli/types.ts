@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { FindExtraGatewayServicesOptions } from "../../daemon/inspect.js";
 
 export type GatewayRpcOpts = {

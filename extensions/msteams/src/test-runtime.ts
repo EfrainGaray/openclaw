@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import path from "node:path";
 import type { PluginRuntime } from "openclaw/plugin-sdk";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "When OpenClaw shows typing indicators and how to tune them"
 read_when:

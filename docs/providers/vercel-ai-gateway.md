@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Vercel AI Gateway"
 summary: "Vercel AI Gateway setup (auth + model selection)"

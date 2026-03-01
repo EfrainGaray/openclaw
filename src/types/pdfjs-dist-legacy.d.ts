@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "pdfjs-dist/legacy/build/pdf.mjs" {
   export type TextItem = {
     str: string;

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Backstory and lore of OpenClaw for context and tone"
 read_when:

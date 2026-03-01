@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { connectGateway } from "./app-gateway.ts";
 import {
   startLogsPolling,

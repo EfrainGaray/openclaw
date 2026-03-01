@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: IRC
 description: Connect OpenClaw to IRC channels and direct messages.

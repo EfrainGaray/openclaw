@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Type, type Static } from "@sinclair/typebox";
 
 const TokenType = Type.Union([

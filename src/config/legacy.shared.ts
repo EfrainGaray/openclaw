@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type LegacyConfigRule = {
   path: string[];
   message: string;

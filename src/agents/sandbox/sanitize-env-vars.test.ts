@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { sanitizeEnvVars } from "./sanitize-env-vars.js";
 

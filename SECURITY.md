@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Security Policy
 
 If you believe you've found a security issue in OpenClaw, please report it privately.

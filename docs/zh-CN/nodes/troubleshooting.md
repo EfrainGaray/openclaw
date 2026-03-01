@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: 节点故障排查：排查配对、前台限制、权限与工具调用失败
 title: 节点故障排查

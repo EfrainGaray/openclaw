@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Changelog Fragments
 
 Use this directory when a PR should not edit `CHANGELOG.md` directly.

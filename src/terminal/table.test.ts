@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { visibleWidth } from "./ansi.js";
 import { wrapNoteMessage } from "./note.js";

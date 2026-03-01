@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseAgentSessionKey } from "../sessions/session-key-utils.js";
 import type { ResolvedQmdConfig } from "./backend-config.js";
 

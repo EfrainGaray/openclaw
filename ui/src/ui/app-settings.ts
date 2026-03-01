@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { refreshChat } from "./app-chat.ts";
 import {
   startLogsPolling,

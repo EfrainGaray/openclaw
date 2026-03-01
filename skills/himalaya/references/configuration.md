@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Himalaya Configuration Reference
 
 Configuration file location: `~/.config/himalaya/config.toml`

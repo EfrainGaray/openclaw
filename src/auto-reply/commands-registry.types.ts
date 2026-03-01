@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawConfig } from "../config/types.js";
 
 export type CommandScope = "text" | "native" | "both";

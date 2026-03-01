@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ConfiguredEntry = {
   key: string;
   ref: { provider: string; model: string };

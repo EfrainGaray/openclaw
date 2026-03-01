@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { BrowserRouteContext } from "../server-context.js";
 import {
   readBody,

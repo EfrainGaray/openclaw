@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Setup guide for developers working on the OpenClaw macOS app"
 read_when:

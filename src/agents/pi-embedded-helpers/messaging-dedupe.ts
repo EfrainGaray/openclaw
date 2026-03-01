@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const MIN_DUPLICATE_TEXT_LENGTH = 10;
 
 /**

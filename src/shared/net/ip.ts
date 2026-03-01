@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import ipaddr from "ipaddr.js";
 
 export type ParsedIpAddress = ipaddr.IPv4 | ipaddr.IPv6;

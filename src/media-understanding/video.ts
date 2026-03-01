@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { DEFAULT_VIDEO_MAX_BASE64_BYTES } from "./defaults.js";
 
 export function estimateBase64Size(bytes: number): number {

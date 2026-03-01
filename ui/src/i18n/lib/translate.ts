@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { en } from "../locales/en.ts";
 import type { Locale, TranslationMap } from "./types.ts";
 

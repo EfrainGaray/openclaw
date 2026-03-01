@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseInlineDirectives } from "../utils/directive-tags.js";
 
 /**

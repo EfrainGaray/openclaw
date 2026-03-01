@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function resolveProcessScopedMap<T>(key: symbol): Map<string, T> {
   const proc = process as NodeJS.Process & {
     [symbolKey: symbol]: Map<string, T> | undefined;

@@ -1,4 +1,5 @@
 #!/usr/bin/env tsx
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Copy export-html templates from src to dist
  */

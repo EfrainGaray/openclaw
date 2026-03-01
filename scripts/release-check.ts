@@ -1,4 +1,5 @@
 #!/usr/bin/env -S node --import tsx
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 
 import { execSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";

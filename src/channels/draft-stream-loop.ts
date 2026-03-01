@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type DraftStreamLoop = {
   update: (text: string) => void;
   flush: () => Promise<void>;

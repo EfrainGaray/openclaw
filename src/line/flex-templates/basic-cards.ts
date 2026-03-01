@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { attachFooterText } from "./common.js";
 import type {
   Action,
