@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Test: before_compaction & after_compaction hook wiring
  */

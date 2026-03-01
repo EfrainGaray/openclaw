@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Activity, UpdatePresenceData } from "@buape/carbon/gateway";
 import type { AgentToolResult } from "@mariozechner/pi-agent-core";
 import type { DiscordActionConfig } from "../../config/config.js";

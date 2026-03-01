@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Nodes: pairing, capabilities, permissions, and CLI helpers for canvas/camera/screen/system"
 read_when:

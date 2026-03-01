@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHash } from "node:crypto";
 import { once } from "node:events";
 import { request } from "node:http";

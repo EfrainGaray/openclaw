@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import OpenClawProtocol
 
 /// Server-push messages from the gateway websocket.

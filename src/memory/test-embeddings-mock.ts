@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function createOpenAIEmbeddingProviderMock(params: {
   embedQuery: (input: string) => Promise<number[]>;
   embedBatch: (input: string[]) => Promise<number[][]>;

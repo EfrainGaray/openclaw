@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { messagingApi } from "@line/bot-sdk";
 import {
   datetimePickerAction,

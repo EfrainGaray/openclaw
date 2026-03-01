@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { mockSessionsConfig, runSessionsJson, writeStore } from "./sessions.test-helpers.js";
 

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Agent runtime (embedded pi-mono), workspace contract, and session bootstrap"
 read_when:

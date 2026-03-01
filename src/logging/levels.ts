@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const ALLOWED_LOG_LEVELS = [
   "silent",
   "fatal",

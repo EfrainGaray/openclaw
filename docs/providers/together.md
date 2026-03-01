@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Together AI setup (auth + model selection)"
 read_when:

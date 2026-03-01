@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Reference: provider-specific transcript sanitization and repair rules"
 read_when:

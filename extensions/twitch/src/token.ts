@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Twitch access token resolution with environment variable support.
  *

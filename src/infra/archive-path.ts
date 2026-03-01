@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import path from "node:path";
 import { resolveSafeBaseDir } from "./path-safety.js";
 

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Client } from "@buape/carbon";
 import { getDiscordGatewayEmitter } from "../monitor.gateway.js";
 

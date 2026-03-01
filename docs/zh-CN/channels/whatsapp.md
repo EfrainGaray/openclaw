@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 处理 WhatsApp/网页渠道行为或收件箱路由时

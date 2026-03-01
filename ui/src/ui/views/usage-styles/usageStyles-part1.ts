@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const usageStylesPart1 = `
   .usage-page-header {
     margin: 4px 0 12px;

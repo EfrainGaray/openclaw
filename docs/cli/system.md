@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI reference for `openclaw system` (system events, heartbeat, presence)"
 read_when:

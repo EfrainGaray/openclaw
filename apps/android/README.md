@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ## OpenClaw Android App
 
 Status: **extremely alpha**. The app is actively being rebuilt from the ground up.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { findCodeRegions, isInsideCode } from "./code-regions.js";
 import { stripReasoningTagsFromText } from "./reasoning-tags.js";
 

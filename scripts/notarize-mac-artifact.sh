@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 set -euo pipefail
 
 # Notarize a macOS artifact (zip/dmg/pkg) and optionally staple the app bundle.

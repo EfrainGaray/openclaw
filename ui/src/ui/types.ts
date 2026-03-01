@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type UpdateAvailable = import("../../../src/infra/update-startup.js").UpdateAvailable;
 
 export type ChannelsStatusSnapshot = {

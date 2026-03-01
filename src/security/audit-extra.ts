@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Re-export barrel for security audit collector functions.
  *

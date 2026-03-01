@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Type } from "@sinclair/typebox";
 import { runZca, parseJsonOutput } from "./zca.js";
 

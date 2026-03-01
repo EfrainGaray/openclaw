@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WebSocket } from "ws";
 import type { ConnectParams } from "../protocol/index.js";
 

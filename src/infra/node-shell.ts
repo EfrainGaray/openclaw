@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function buildNodeShellCommand(command: string, platform?: string | null) {
   const normalized = String(platform ?? "")
     .trim()

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { escapeXml } from "../voice-mapping.js";
 
 export function generateNotifyTwiml(message: string, voice: string): string {

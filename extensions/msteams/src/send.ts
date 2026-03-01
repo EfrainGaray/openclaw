@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawConfig } from "openclaw/plugin-sdk";
 import { loadWebMedia, resolveChannelMediaMaxBytes } from "openclaw/plugin-sdk";
 import { createMSTeamsConversationStoreFs } from "./conversation-store-fs.js";

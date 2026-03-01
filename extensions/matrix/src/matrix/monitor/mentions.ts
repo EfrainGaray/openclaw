@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { getMatrixRuntime } from "../../runtime.js";
 
 // Type for room message content with mentions

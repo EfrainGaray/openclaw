@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type CompiledGlobPattern =
   | { kind: "all" }
   | { kind: "exact"; value: string }

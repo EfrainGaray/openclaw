@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { escapeRegExp } from "../utils.js";
 
 const ESC = "\x1b";

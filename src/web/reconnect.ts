@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { randomUUID } from "node:crypto";
 import type { OpenClawConfig } from "../config/config.js";
 import type { BackoffPolicy } from "../infra/backoff.js";

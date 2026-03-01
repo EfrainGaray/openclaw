@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ErrorObject } from "ajv";
 import { describe, expect, it } from "vitest";
 import { formatValidationErrors } from "./index.js";

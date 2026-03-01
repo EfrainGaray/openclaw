@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // swift-tools-version: 6.2
 // Package manifest for the OpenClaw macOS companion (menu bar app + IPC library).
 

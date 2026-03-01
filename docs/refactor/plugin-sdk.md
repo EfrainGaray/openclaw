@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Plan: one clean plugin SDK + runtime for all messaging connectors"
 read_when:

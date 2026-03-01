@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeAccountId } from "../../routing/session-key.js";
 
 export type BindingTargetKind = "subagent" | "session";

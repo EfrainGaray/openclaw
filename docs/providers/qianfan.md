@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Qianfan's unified API to access many models in OpenClaw"
 read_when:

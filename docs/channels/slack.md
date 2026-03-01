@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Slack setup and runtime behavior (Socket Mode + HTTP Events API)"
 read_when:

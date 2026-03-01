@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { vi } from "vitest";
 import { createInboundContextCapture } from "./inbound-contract-capture.js";
 import { buildDispatchInboundContextCapture } from "./inbound-contract-capture.js";

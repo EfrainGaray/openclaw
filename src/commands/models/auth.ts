@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { confirm as clackConfirm, select as clackSelect, text as clackText } from "@clack/prompts";
 import {
   resolveAgentDir,

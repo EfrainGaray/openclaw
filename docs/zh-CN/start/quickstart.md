@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你希望以最快的方式从安装到运行一个可用的 Gateway 网关

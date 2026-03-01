@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Context: what the model sees, how it is built, and how to inspect it"
 read_when:

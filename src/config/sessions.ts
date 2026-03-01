@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export * from "./sessions/group.js";
 export * from "./sessions/artifacts.js";
 export * from "./sessions/metadata.js";

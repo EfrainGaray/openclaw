@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import CoreMotion
 import Foundation
 import OpenClawKit

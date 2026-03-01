@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Plugin runtime singleton.
  * Stores the PluginRuntime from api.runtime (set during register()).

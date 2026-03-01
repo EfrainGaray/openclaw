@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Inbound channel location parsing (Telegram + WhatsApp) and context fields"
 read_when:

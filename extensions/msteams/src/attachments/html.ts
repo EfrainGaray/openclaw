@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   ATTACHMENT_TAG_RE,
   extractHtmlFromAttachment,

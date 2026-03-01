@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw on DigitalOcean (simple paid VPS option)"
 read_when:

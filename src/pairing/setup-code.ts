@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import os from "node:os";
 import type { OpenClawConfig } from "../config/types.js";
 import { resolveGatewayBindUrl } from "../shared/gateway-bind-url.js";

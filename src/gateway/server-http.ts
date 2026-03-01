@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   createServer as createHttpServer,
   type Server as HttpServer,

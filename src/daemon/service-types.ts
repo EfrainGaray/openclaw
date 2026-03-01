@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type GatewayServiceEnv = Record<string, string | undefined>;
 
 export type GatewayServiceInstallArgs = {

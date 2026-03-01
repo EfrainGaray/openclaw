@@ -1,2 +1,3 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export { forceFreePort } from "./ports.js";
 export { buildProgram } from "./program/build-program.js";

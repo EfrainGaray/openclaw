@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { LogLevel } from "../../logging/levels.js";
 
 type ShouldLogVerbose = typeof import("../../globals.js").shouldLogVerbose;

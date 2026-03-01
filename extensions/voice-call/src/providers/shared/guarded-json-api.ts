@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { fetchWithSsrFGuard } from "openclaw/plugin-sdk";
 
 type GuardedJsonApiRequestParams = {

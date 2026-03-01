@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "GLM model family overview + how to use it in OpenClaw"
 read_when:

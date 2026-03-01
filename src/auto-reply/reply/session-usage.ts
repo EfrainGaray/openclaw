@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { setCliSessionId } from "../../agents/cli-session.js";
 import {
   deriveSessionTotalTokens,

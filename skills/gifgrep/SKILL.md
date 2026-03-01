@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: gifgrep
 description: Search GIF providers with CLI/TUI, download results, and extract stills/sheets.

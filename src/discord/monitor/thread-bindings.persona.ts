@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { SYSTEM_MARK } from "../../infra/system-message.js";
 import type { ThreadBindingRecord } from "./thread-bindings.types.js";
 

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "CLI onboarding wizard: guided setup for gateway, workspace, channels, and skills"
 read_when:

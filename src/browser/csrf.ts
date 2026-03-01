@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { NextFunction, Request, Response } from "express";
 import { isLoopbackHost } from "../gateway/net.js";
 

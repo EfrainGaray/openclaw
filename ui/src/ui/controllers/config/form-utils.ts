@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function cloneConfigObject<T>(value: T): T {
   if (typeof structuredClone === "function") {
     return structuredClone(value);

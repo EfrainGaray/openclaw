@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createRequire } from "node:module";
 import { installProcessWarningFilter } from "../infra/warning-filter.js";
 

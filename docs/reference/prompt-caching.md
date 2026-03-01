@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Prompt Caching"
 summary: "Prompt caching knobs, merge order, provider behavior, and tuning patterns"

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // zca-cli wrapper types
 export type ZcaRunOptions = {
   profile?: string;

@@ -1,3 +1,4 @@
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 """Tests for write_gallery HTML escaping (fixes #12538 - stored XSS)."""
 
 import tempfile

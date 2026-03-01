@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Express } from "express";
 import express from "express";
 import { browserMutationGuardMiddleware } from "./csrf.js";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Cron jobs + wakeups for the Gateway scheduler"
 read_when:

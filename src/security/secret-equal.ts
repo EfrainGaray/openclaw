@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHash, timingSafeEqual } from "node:crypto";
 
 export function safeEqualSecret(

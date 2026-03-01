@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function countLines(text: string): number {
   return text.split("\n").length;
 }

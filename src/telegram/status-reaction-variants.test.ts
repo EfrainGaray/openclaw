@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { DEFAULT_EMOJIS } from "../channels/status-reactions.js";
 import {

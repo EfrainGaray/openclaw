@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentToolResult } from "@mariozechner/pi-agent-core";
 
 export function extractToolPayload(result: AgentToolResult<unknown>): unknown {

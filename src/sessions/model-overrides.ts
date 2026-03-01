@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SessionEntry } from "../config/sessions.js";
 
 export type ModelOverrideSelection = {

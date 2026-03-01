@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isLoopbackHost } from "../gateway/net.js";
 
 type HostSource = string | null | undefined;

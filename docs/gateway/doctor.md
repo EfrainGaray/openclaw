@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Doctor command: health checks, config migrations, and repair steps"
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Image and media handling rules for send, gateway, and agent replies"
 read_when:

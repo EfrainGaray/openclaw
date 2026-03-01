@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Agent session tools for listing sessions, fetching history, and sending cross-session messages"
 read_when:

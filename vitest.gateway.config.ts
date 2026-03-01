@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { defineConfig } from "vitest/config";
 import baseConfig from "./vitest.config.ts";
 

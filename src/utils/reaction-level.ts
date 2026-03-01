@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ReactionLevel = "off" | "ack" | "minimal" | "extensive";
 
 export type ResolvedReactionLevel = {

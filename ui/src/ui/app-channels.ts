@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawApp } from "./app.ts";
 import {
   loadChannels,

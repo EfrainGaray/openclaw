@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // Test setup file for nostr extension
 import { vi } from "vitest";
 

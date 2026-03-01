@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * LRU-based seen event tracker with TTL support.
  * Prevents unbounded memory growth under high load or abuse.

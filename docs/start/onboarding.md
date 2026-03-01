@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "First-run onboarding flow for OpenClaw (macOS app)"
 read_when:

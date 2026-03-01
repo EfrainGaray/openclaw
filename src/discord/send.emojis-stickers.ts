@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Routes } from "discord-api-types/v10";
 import { loadWebMediaRaw } from "../web/media.js";
 import { normalizeEmojiName, resolveDiscordRest } from "./send.shared.js";

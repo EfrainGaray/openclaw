@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: camsnap
 description: Capture frames or clips from RTSP/ONVIF cameras.

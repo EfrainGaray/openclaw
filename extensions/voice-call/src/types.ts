@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { z } from "zod";
 import type { CallMode } from "./config.js";
 

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: Node + tsx "__name is not a function" crash notes and workarounds
 read_when:

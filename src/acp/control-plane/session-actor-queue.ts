@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export class SessionActorQueue {
   private readonly tailBySession = new Map<string, Promise<void>>();
   private readonly pendingBySession = new Map<string, number>();

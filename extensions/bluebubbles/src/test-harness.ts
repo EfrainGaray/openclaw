@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Mock } from "vitest";
 import { afterEach, beforeEach, vi } from "vitest";
 

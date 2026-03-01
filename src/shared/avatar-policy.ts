@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import path from "node:path";
 
 export const AVATAR_MAX_BYTES = 2 * 1024 * 1024;

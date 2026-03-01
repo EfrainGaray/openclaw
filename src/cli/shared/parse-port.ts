@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function parsePort(raw: unknown): number | null {
   if (raw === undefined || raw === null) {
     return null;

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: discord
 description: "Discord ops via the message tool (channel=discord)."

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # @openclaw/diffs
 
 Read-only diff viewer plugin for **OpenClaw** agents.

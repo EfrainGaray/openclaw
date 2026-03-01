@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type MediaUnderstandingSkipReason = "maxBytes" | "timeout" | "unsupported" | "empty";
 
 export class MediaUnderstandingSkipError extends Error {

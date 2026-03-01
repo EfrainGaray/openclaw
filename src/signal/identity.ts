@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeE164 } from "../utils.js";
 
 export type SignalSender =

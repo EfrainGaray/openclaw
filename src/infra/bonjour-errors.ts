@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function formatBonjourError(err: unknown): string {
   if (err instanceof Error) {
     const msg = err.message || String(err);

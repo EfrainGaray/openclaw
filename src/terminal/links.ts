@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { formatTerminalLink } from "../utils.js";
 
 export const DOCS_ROOT = "https://docs.openclaw.ai";

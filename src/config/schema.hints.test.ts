@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
 import { __test__, isSensitiveConfigPath } from "./schema.hints.js";

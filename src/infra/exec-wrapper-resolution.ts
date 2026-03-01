@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import path from "node:path";
 
 export const MAX_DISPATCH_WRAPPER_DEPTH = 4;

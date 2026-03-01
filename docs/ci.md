@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: CI Pipeline
 description: How the OpenClaw CI pipeline works

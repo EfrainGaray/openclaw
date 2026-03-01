@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { MatrixClient } from "@vector-im/matrix-bot-sdk";
 import { EventType, type MatrixDirectAccountData } from "./types.js";
 

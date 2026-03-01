@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function normalizeInboundTextNewlines(input: string): string {
   // Normalize actual newline characters (CR+LF and CR to LF).
   // Do NOT replace literal backslash-n sequences (\\n) as they may be part of

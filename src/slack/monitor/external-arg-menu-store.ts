@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { generateSecureToken } from "../../infra/secure-random.js";
 
 const SLACK_EXTERNAL_ARG_MENU_TOKEN_BYTES = 18;

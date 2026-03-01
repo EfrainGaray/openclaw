@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import AVFoundation
 import Contacts
 import CoreLocation

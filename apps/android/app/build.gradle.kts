@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import com.android.build.api.variant.impl.VariantOutputImpl
 
 plugins {

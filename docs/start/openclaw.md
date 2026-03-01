@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "End-to-end guide for running OpenClaw as a personal assistant with safety cautions"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { detectBinary } from "../../../commands/onboard-helpers.js";
 import type { OpenClawConfig } from "../../../config/config.js";
 import {

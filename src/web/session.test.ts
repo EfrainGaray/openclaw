@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { EventEmitter } from "node:events";
 import fsSync from "node:fs";
 import path from "node:path";

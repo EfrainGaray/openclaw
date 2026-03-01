@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { WebSocket } from "ws";
 import { captureEnv } from "../test-utils/env.js";
 import {

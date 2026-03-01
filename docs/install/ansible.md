@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Automated, hardened OpenClaw installation with Ansible, Tailscale VPN, and firewall isolation"
 read_when:

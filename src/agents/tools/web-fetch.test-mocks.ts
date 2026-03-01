@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { vi } from "vitest";
 
 // Avoid dynamic-importing heavy readability deps in unit test suites.

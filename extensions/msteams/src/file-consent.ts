@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * FileConsentCard utilities for MS Teams large file uploads (>4MB) in personal chats.
  *

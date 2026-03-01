@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ReplyToMode } from "../config/types.js";
 import type { SlackAppMentionEvent, SlackMessageEvent } from "./types.js";
 

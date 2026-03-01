@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 process.stdout.write("ready\n");
 
 const keepAlive = setInterval(() => {}, 1000);

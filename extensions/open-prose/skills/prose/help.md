@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenProse Help
 
 Load this file when a user invokes `prose help` or asks about OpenProse.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { FinalizedMsgContext, MsgContext } from "../templating.js";
 import { finalizeInboundContext } from "./inbound-context.js";
 

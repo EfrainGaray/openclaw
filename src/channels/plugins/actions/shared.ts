@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type OptionalDefaultGate<TKey extends string> = (key: TKey, defaultValue?: boolean) => boolean;
 
 type TokenSourcedAccount = {

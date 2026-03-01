@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { computeBackoff, sleepWithAbort, type BackoffPolicy } from "../infra/backoff.js";
 
 export type TelegramSendChatActionLogger = (message: string) => void;

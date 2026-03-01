@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { extractErrorCode, formatErrorMessage } from "../infra/errors.js";
 
 const RECOVERABLE_ERROR_CODES = new Set([

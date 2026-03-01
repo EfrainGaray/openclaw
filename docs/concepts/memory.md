@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Memory"
 summary: "How OpenClaw memory works (workspace files + automatic memory flush)"

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Mock, vi } from "vitest";
 
 export const messageCommand: Mock<(...args: unknown[]) => unknown> = vi.fn();

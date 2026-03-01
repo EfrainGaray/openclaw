@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Container } from "@buape/carbon";
 import type { OpenClawConfig } from "../config/config.js";
 import { resolveDiscordAccount } from "./accounts.js";

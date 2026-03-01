@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw ACP Bridge
 
 This document describes how the OpenClaw ACP (Agent Client Protocol) bridge works,

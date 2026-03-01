@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How the Gateway, nodes, and canvas host connect."
 read_when:

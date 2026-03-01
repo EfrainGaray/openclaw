@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawPluginConfigSchema } from "openclaw/plugin-sdk";
 import {
   DIFF_LAYOUTS,

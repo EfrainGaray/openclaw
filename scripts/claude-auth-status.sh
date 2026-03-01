@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Claude Code Authentication Status Checker
 # Checks both Claude Code and OpenClaw auth status
 

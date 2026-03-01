@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { defaultRuntime } from "../../../runtime.js";
 import {
   buildCollectPrompt,

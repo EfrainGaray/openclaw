@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawPluginApi } from "openclaw/plugin-sdk";
 
 type ElevenLabsVoice = {

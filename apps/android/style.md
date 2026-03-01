@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw Android UI Style Guide
 
 Scope: all native Android UI in `apps/android` (Jetpack Compose).

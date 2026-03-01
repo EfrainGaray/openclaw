@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "macOS Skills settings UI and gateway-backed status"
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Hooks: event-driven automation for commands and lifecycle events"
 read_when:

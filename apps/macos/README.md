@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw macOS app (dev + signing)
 
 ## Quick dev run

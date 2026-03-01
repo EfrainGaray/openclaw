@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Clawnet refactor: unify network protocol, roles, auth, approvals, identity"
 read_when:

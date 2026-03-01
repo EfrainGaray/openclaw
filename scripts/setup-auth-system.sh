@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Setup OpenClaw Auth Management System
 # Run this once to set up:
 # 1. Long-lived Claude Code token

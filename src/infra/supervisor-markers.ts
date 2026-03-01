@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const SUPERVISOR_HINT_ENV_VARS = [
   // macOS launchd
   "LAUNCH_JOB_LABEL",

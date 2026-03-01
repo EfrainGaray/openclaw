@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 import { getReplyFromConfig } from "./auto-reply/reply.js";

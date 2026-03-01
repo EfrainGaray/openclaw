@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GatewayBrowserClient } from "../gateway.ts";
 
 export type NodesState = {

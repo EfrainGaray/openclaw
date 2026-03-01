@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { vi } from "vitest";
 import { monitorWebChannel } from "./auto-reply.js";
 import {

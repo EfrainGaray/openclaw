@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OutboundSendDeps } from "../infra/outbound/deliver.js";
 import {
   createOutboundSendDepsFromCliSource,

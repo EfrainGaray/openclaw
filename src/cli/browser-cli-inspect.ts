@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Command } from "commander";
 import type { SnapshotResult } from "../browser/client.js";
 import { loadConfig } from "../config/config.js";

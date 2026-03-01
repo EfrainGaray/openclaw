@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export * from "./client-actions-core.js";
 export * from "./client-actions-observe.js";
 export * from "./client-actions-state.js";

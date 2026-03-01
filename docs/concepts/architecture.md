@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "WebSocket gateway architecture, components, and client flows"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 

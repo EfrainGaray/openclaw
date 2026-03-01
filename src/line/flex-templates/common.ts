@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { FlexBox, FlexBubble, FlexText } from "./types.js";
 
 export function attachFooterText(bubble: FlexBubble, footer: string) {

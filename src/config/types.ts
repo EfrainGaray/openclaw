@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // Split into focused modules to keep files small and improve edit locality.
 
 export * from "./types.agent-defaults.js";

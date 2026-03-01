@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { DatabaseSync } from "node:sqlite";
 
 export function ensureMemoryIndexSchema(params: {

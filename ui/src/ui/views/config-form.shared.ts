@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ConfigUiHints } from "../types.ts";
 
 export type JsonSchema = {

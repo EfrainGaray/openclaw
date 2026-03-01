@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GatewayAuthChoice } from "../commands/onboard-types.js";
 
 export type WizardFlow = "quickstart" | "advanced";

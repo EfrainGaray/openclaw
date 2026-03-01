@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Command } from "commander";
 import type { BrowserFormField } from "../../browser/client-actions-core.js";
 import {

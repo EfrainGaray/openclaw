@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Deploy OpenClaw on Fly.io
 title: Fly.io

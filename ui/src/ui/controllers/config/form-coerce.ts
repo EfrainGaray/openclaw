@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { schemaType, type JsonSchema } from "../../views/config-form.shared.ts";
 
 function coerceNumberString(value: string, integer: boolean): number | undefined | string {

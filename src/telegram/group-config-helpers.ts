@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { TelegramGroupConfig, TelegramTopicConfig } from "../config/types.js";
 import { firstDefined } from "./bot-access.js";
 

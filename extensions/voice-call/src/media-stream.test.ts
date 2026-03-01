@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { once } from "node:events";
 import http from "node:http";
 import { describe, expect, it } from "vitest";

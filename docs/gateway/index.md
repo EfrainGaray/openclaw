@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Runbook for the Gateway service, lifecycle, and operations"
 read_when:

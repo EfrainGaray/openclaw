@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 
 import module from "node:module";
 

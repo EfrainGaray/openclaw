@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "TypeBox schemas as the single source of truth for the gateway protocol"
 read_when:

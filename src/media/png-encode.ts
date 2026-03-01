@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Minimal PNG encoder for generating simple RGBA images without native dependencies.
  * Used for QR codes, live probes, and other programmatic image generation.

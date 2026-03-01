@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Block, KnownBlock } from "@slack/web-api";
 
 const SLACK_MAX_BLOCKS = 50;

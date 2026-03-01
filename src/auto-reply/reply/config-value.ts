@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function parseConfigValue(raw: string): {
   value?: unknown;
   error?: string;

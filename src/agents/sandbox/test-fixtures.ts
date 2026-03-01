@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SandboxContext } from "./types.js";
 
 export function createSandboxTestContext(params?: {

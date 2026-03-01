@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Holy grail refactor plan for one unified runtime streaming pipeline across main, subagent, and ACP"
 owner: "onutc"

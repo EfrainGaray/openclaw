@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 package ai.openclaw.android
 
 enum class VoiceWakeMode(val rawValue: String) {

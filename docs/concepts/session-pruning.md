@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Session Pruning"
 summary: "Session pruning: tool-result trimming to reduce context bloat"

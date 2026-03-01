@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How OpenClaw sandboxing works: modes, scopes, workspace access, and images"
 title: Sandboxing

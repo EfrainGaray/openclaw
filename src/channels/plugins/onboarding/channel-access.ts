@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WizardPrompter } from "../../../wizard/prompts.js";
 import { splitOnboardingEntries } from "./helpers.js";
 

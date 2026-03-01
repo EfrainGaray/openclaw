@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # BlueBubbles extension (developer reference)
 
 This directory contains the **BlueBubbles external channel plugin** for OpenClaw.

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Logging surfaces, file logs, WS log styles, and console formatting"
 read_when:

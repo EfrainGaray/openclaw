@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "cli-highlight" {
   export type HighlightOptions = {
     language?: string;

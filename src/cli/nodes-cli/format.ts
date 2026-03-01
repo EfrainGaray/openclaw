@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export { parseNodeList, parsePairingList } from "../../shared/node-list-parse.js";
 
 export function formatPermissions(raw: unknown) {

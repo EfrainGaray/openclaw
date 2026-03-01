@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 type UnknownRecord = Record<string, unknown>;
 
 function readString(value: unknown): string | undefined {

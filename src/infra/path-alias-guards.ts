@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   BOUNDARY_PATH_ALIAS_POLICIES,
   resolveBoundaryPath,

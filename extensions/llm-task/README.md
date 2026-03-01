@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # LLM Task (plugin)
 
 Adds an **optional** agent tool `llm-task` for running **JSON-only** LLM tasks

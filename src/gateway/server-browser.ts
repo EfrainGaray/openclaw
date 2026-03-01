@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isTruthyEnvValue } from "../infra/env.js";
 
 export type BrowserControlServer = {

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Directive syntax for /think + /verbose and how they affect model reasoning"
 read_when:

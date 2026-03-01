@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelStatusIssue } from "../channels/plugins/types.js";
 
 type RuntimeLifecycleSnapshot = {

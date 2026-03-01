@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function resolveMatrixSenderUsername(senderId: string): string | undefined {
   const username = senderId.split(":")[0]?.replace(/^@/, "").trim();
   return username ? username : undefined;

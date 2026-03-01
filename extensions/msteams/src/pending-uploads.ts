@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * In-memory storage for files awaiting user consent in the FileConsentCard flow.
  *

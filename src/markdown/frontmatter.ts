@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import YAML from "yaml";
 
 export type ParsedFrontmatter = Record<string, string>;

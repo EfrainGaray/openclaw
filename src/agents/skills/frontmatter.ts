@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Skill } from "@mariozechner/pi-coding-agent";
 import { parseFrontmatterBlock } from "../../markdown/frontmatter.js";
 import {

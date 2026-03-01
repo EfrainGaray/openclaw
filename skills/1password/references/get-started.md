@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # 1Password CLI get-started (summary)
 
 - Works on macOS, Windows, and Linux.

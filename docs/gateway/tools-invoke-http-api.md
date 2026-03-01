@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Invoke a single tool directly via the Gateway HTTP endpoint"
 read_when:

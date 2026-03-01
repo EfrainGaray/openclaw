@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ToolDisplayActionSpec = {
   label?: string;
   detailKeys?: string[];

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createChannelRegistryLoader } from "./registry-loader.js";
 import type { ChannelId, ChannelPlugin } from "./types.js";
 

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type OutboundReplyPayload = {
   text?: string;
   mediaUrls?: string[];

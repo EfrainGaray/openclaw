@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { buildInboundMediaNote } from "./media-note.js";
 import { createSuccessfulImageMediaDecision } from "./media-understanding.test-fixtures.js";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Fast channel level troubleshooting with per channel failure signatures and fixes"
 read_when:

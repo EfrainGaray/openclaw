@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Real-world OpenClaw projects from the community
 summary: 社区构建的基于 OpenClaw 的项目和集成

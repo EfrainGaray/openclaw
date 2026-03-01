@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { IncomingMessage, ServerResponse } from "node:http";
 import type { PluginLogger } from "openclaw/plugin-sdk";
 import type { DiffArtifactStore } from "./store.js";

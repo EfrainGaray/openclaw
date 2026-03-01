@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { Buffer } from "node:buffer";
 import type WebSocket from "ws";
 

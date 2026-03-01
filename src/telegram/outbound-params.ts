@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function parseTelegramReplyToMessageId(replyToId?: string | null): number | undefined {
   if (!replyToId) {
     return undefined;

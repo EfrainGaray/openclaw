@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AgentMessage } from "@mariozechner/pi-agent-core";
 
 function validateTurnsWithConsecutiveMerge<TRole extends "assistant" | "user">(params: {

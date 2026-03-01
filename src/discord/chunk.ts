@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { chunkMarkdownTextWithMode, type ChunkMode } from "../auto-reply/chunk.js";
 
 export type ChunkDiscordTextOpts = {

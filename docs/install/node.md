@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Node.js"
 summary: "Install and configure Node.js for OpenClaw — version requirements, install options, and PATH troubleshooting"

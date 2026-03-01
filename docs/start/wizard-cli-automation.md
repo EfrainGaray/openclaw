@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Scripted onboarding and agent setup for the OpenClaw CLI"
 read_when:

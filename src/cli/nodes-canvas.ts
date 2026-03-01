@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import * as path from "node:path";
 import { resolveCliName } from "./cli-name.js";
 import { asRecord, asString, resolveTempPathParts } from "./nodes-media-utils.js";

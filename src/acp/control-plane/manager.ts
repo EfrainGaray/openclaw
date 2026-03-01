@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { AcpSessionManager } from "./manager.core.js";
 
 export { AcpSessionManager } from "./manager.core.js";

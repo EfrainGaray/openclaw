@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Synology Chat HTTP client.
  * Sends messages TO Synology Chat via the incoming webhook URL.

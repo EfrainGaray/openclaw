@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function buildOpenAiResponsesTestModel(id = "gpt-5.2") {
   return {
     id,

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Android app (node): connection runbook + Canvas/Chat/Camera"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { sendMessageWhatsApp } from "../channels/web/index.js";
 import type { sendMessageDiscord } from "../discord/send.js";
 import type { sendMessageIMessage } from "../imessage/send.js";

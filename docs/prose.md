@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenProse: .prose workflows, slash commands, and state in OpenClaw"
 read_when:

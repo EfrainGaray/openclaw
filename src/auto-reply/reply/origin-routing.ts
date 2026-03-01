@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OriginatingChannelType } from "../templating.js";
 
 function normalizeProviderValue(value?: string): string | undefined {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isCanonicalDottedDecimalIPv4 } from "./ip.js";
 
 export function validateDottedDecimalIPv4Input(value: string | undefined): string | undefined {

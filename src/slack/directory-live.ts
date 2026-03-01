@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { DirectoryConfigParams } from "../channels/plugins/directory-config.js";
 import type { ChannelDirectoryEntry } from "../channels/plugins/types.js";
 import { resolveSlackAccount } from "./accounts.js";

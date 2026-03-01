@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 description: Update Clawdbot from upstream when branch has diverged (ahead/behind)
 ---

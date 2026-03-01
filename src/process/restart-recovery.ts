@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Returns an iteration hook for in-process restart loops.
  * The first call is considered initial startup and does nothing.

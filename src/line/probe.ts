@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { messagingApi } from "@line/bot-sdk";
 import { withTimeout } from "../utils/with-timeout.js";
 import type { LineProbeResult } from "./types.js";

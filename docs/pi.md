@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Pi Integration Architecture"
 summary: "Architecture of OpenClaw's embedded Pi agent integration and session lifecycle"

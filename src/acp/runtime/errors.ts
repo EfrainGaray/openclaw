@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const ACP_ERROR_CODES = [
   "ACP_BACKEND_MISSING",
   "ACP_BACKEND_UNAVAILABLE",

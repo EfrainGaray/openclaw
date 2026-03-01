@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Gmail Pub/Sub push wired into OpenClaw webhooks via gogcli"
 read_when:

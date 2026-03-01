@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseDiscordTarget } from "../../../discord/targets.js";
 
 export function normalizeDiscordMessagingTarget(raw: string): string | undefined {

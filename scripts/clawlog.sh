@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 
 # VibeTunnel Logging Utility
 # Simplifies access to VibeTunnel logs using macOS unified logging system

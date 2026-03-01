@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import chalk from "chalk";
 
 type HighlightTheme = Record<string, (text: string) => string>;

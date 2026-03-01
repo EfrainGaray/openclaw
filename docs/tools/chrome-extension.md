@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Chrome extension: let OpenClaw drive your existing Chrome tab"
 read_when:

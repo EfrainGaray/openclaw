@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OAuth in OpenClaw: token exchange, storage, and multi-account patterns"
 read_when:

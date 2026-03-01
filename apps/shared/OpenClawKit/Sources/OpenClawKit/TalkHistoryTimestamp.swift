@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 public enum TalkHistoryTimestamp: Sendable {
     /// Gateway history timestamps have historically been emitted as either seconds (Double, epoch seconds)
     /// or milliseconds (Double, epoch ms). This helper accepts either.

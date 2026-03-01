@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SessionEntry } from "../config/sessions.js";
 
 export function formatProviderModelRef(providerRaw: string, modelRaw: string): string {

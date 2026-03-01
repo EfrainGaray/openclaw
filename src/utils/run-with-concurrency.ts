@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ConcurrencyErrorMode = "continue" | "stop";
 
 export async function runTasksWithConcurrency<T>(params: {

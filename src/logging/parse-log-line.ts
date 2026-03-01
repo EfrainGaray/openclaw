@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ParsedLogLine = {
   time?: string;
   level?: string;

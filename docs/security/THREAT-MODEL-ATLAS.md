@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw Threat Model v1.0
 
 ## MITRE ATLAS Framework

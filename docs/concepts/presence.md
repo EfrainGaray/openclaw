@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How OpenClaw presence entries are produced, merged, and displayed"
 read_when:

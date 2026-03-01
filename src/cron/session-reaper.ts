@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Cron session reaper — prunes completed isolated cron run sessions
  * from the session store after a configurable retention period.

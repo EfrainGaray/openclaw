@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Camera capture (iOS node + macOS app) for agent use: photos (jpg) and short video clips (mp4)"
 read_when:

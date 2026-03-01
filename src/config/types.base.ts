@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChatType } from "../channels/chat-type.js";
 
 export type ReplyMode = "text" | "command";

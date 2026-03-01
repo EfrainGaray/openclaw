@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { html, nothing } from "lit";
 import { icons } from "../icons.ts";
 import type { ConfigUiHints } from "../types.ts";

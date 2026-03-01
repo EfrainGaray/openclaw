@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { formatAcpRuntimeErrorText } from "./error-text.js";
 import { AcpRuntimeError } from "./errors.js";

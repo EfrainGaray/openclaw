@@ -1,4 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # OpenClaw Auth Widget for Termux
 # Place in ~/.shortcuts/ for Termux:Widget
 #

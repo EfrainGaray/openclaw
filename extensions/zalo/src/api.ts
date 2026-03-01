@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Zalo Bot API client
  * @see https://bot.zaloplatforms.com/docs

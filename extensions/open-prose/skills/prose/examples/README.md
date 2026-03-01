@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenProse Examples
 
 These examples demonstrate workflows using OpenProse's full feature set.

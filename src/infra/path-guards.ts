@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import path from "node:path";
 
 const NOT_FOUND_CODES = new Set(["ENOENT", "ENOTDIR"]);

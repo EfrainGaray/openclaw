@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: bear-notes
 description: Create, search, and manage Bear notes via grizzly CLI.

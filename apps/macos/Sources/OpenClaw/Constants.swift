@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import Foundation
 
 // Stable identifier used for both the macOS LaunchAgent label and Nix-managed defaults suite.

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw Codebase Patterns
 
 **Always reuse existing code - no redundancy!**

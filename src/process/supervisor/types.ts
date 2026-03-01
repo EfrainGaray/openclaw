@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type RunState = "starting" | "running" | "exiting" | "exited";
 
 export type TerminationReason =

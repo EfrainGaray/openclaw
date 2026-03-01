@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Optional Docker-based setup and onboarding for OpenClaw"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isWSLEnv } from "../infra/wsl.js";
 
 export function isRemoteEnvironment(): boolean {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 // Shared tool-risk constants.
 // Keep these centralized so gateway HTTP restrictions, security audits, and ACP prompts don't drift.
 

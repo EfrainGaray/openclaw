@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const shortenText = (value: string, maxLen: number) => {
   const chars = Array.from(value);
   if (chars.length <= maxLen) {

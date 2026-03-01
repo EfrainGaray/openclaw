@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 """
 Skill Packager - Creates a distributable .skill file of a skill folder
 

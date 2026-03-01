@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeOptionalAccountId } from "../routing/account-id.js";
 
 export function normalizeAccountId(value?: string): string | undefined {

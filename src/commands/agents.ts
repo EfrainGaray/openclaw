@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export * from "./agents.bindings.js";
 export * from "./agents.commands.bind.js";
 export * from "./agents.commands.add.js";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export { formatTimeAgo } from "../../infra/format-time/format-relative.ts";
 export { formatDurationPrecise } from "../../infra/format-time/format-duration.ts";
 

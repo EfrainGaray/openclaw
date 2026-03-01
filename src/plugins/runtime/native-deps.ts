@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type NativeDependencyHintParams = {
   packageName: string;
   manager?: "pnpm" | "npm" | "yarn";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function createSessionManagerRuntimeRegistry<TValue>() {
   // Session-scoped runtime registry keyed by object identity.
   // The SessionManager instance must stay stable across set/get calls.

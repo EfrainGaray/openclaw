@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fsPromises from "node:fs/promises";
 import { resolveBrowserConfig } from "../browser/config.js";
 import {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { TranslationMap } from "../lib/types.ts";
 
 export const zh_TW: TranslationMap = {

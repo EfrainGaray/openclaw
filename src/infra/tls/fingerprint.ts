@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function normalizeFingerprint(input: string): string {
   const trimmed = input.trim();
   const withoutPrefix = trimmed.replace(/^sha-?256\s*:?\s*/i, "");

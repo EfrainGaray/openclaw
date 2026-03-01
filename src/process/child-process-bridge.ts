@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChildProcess } from "node:child_process";
 import process from "node:process";
 

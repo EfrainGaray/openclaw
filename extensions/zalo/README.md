@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # @openclaw/zalo
 
 Zalo channel plugin for OpenClaw (Bot API).

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Security considerations and threat model for running an AI gateway with shell access"
 read_when:

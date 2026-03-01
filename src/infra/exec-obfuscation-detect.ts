@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Detects obfuscated or encoded commands that could bypass allowlist-based
  * security filters.

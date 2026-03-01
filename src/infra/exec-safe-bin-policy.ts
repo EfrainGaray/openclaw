@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export {
   SAFE_BIN_PROFILE_FIXTURES,
   SAFE_BIN_PROFILES,

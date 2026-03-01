@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeShip } from "../targets.js";
 
 export function formatModelName(modelString?: string | null): string {

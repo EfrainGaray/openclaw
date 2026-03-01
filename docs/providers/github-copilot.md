@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Sign in to GitHub Copilot from OpenClaw using the device flow"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { SessionManager } from "@mariozechner/pi-coding-agent";
 
 type AppendMessageArg = Parameters<SessionManager["appendMessage"]>[0];

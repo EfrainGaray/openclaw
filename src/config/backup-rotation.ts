@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const CONFIG_BACKUP_COUNT = 5;
 
 export async function rotateConfigBackups(

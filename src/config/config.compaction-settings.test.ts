@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { loadConfig } from "./config.js";
 import { withTempHomeConfig } from "./test-helpers.js";

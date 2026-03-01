@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw on Raspberry Pi (budget self-hosted setup)"
 read_when:

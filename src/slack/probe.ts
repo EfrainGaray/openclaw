@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { BaseProbeResult } from "../channels/plugins/types.js";
 import { withTimeout } from "../utils/with-timeout.js";
 import { createSlackWebClient } from "./client.js";

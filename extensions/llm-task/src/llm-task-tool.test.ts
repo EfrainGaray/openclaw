@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
 vi.mock("../../../src/agents/pi-embedded-runner.js", () => {

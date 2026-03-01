@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Signal reactions via signal-cli JSON-RPC API
  */

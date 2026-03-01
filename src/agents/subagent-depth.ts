@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "node:fs";
 import JSON5 from "json5";
 import type { OpenClawConfig } from "../config/config.js";

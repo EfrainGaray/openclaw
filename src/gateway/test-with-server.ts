@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterAll, beforeAll } from "vitest";
 import { startServerWithClient } from "./test-helpers.js";
 import { connectOk } from "./test-helpers.js";

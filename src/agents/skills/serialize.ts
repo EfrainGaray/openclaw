@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const SKILLS_SYNC_QUEUE = new Map<string, Promise<unknown>>();
 
 export async function serializeByKey<T>(key: string, task: () => Promise<T>) {

@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 
 # Copyright 2025 Google LLC
 #

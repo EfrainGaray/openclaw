@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { theme } from "../theme/theme.js";
 import { MarkdownMessageComponent } from "./markdown-message.js";
 

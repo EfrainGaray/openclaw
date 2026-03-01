@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { normalizeVerboseLevel, type VerboseLevel } from "../auto-reply/thinking.js";
 import type { SessionEntry } from "../config/sessions.js";
 

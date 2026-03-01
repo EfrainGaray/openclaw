@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ThemeMode } from "./theme.ts";
 
 export type ThemeTransitionContext = {

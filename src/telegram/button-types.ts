@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type TelegramButtonStyle = "danger" | "success" | "primary";
 
 export type TelegramInlineButton = {

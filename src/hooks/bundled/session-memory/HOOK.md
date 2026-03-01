@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: session-memory
 description: "Save session context to memory when /new or /reset command is issued"

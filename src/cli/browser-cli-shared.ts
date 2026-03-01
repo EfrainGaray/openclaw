@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { GatewayRpcOpts } from "./gateway-rpc.js";
 import { callGatewayFromCli } from "./gateway-rpc.js";
 

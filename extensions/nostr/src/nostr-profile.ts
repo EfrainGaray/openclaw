@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Nostr Profile Management (NIP-01 kind:0)
  *

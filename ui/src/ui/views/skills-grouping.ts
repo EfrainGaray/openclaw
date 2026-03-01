@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { SkillStatusEntry } from "../types.ts";
 
 export type SkillGroup = {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { enqueueAnnounce, resetAnnounceQueuesForTests } from "./subagent-announce-queue.js";
 

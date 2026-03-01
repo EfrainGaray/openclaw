@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { IncomingMessage } from "node:http";
 import { safeEqualSecret } from "../security/secret-equal.js";
 

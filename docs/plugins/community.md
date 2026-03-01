@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Community plugins: quality bar, hosting requirements, and PR submission path"
 read_when:

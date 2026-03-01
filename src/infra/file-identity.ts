@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type FileIdentityStat = {
   dev: number | bigint;
   ino: number | bigint;

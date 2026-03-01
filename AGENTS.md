@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Repository Guidelines
 
 - Repo: https://github.com/openclaw/openclaw

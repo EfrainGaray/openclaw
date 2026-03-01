@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import {
   DEFAULT_ACCOUNT_ID,
   buildPendingHistoryContextFromMap,

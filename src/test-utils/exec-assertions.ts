@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { expect } from "vitest";
 
 export function expectSingleNpmInstallIgnoreScriptsCall(params: {

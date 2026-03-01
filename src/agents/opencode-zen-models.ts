@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * OpenCode Zen model catalog with dynamic fetching, caching, and static fallback.
  *

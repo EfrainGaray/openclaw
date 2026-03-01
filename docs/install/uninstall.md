@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Uninstall OpenClaw completely (CLI, service, state, workspace)"
 read_when:

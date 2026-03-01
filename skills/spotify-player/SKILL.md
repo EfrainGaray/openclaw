@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: spotify-player
 description: Terminal Spotify playback/search via spogo (preferred) or spotify_player.

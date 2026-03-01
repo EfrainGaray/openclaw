@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import Foundation
 
 // NetService-based resolver for Bonjour services.

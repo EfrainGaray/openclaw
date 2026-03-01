@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import AjvPkg, { type ErrorObject, type ValidateFunction } from "ajv";
 
 const ajv = new (AjvPkg as unknown as new (opts?: object) => import("ajv").default)({

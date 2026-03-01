@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { spawn } from "node:child_process";
 
 const DEFAULT_GRACE_MS = 3000;

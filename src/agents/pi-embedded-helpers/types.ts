@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type EmbeddedContextFile = { path: string; content: string };
 
 export type FailoverReason =

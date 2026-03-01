@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw is a multi-channel gateway for AI agents that runs on any OS."
 read_when:

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你希望智能体驱动现有的 Chrome 标签页（工具栏按钮）

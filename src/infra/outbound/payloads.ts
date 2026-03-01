@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseReplyDirectives } from "../../auto-reply/reply/reply-directives.js";
 import {
   isRenderablePayload,

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Full reference for the CLI onboarding wizard: every step, flag, and config field"
 read_when:

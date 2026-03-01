@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ArgSplitEscapeMode = "none" | "backslash" | "backslash-quote-only";
 
 export function splitArgsPreservingQuotes(

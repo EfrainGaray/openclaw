@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * In-memory sliding-window rate limiter for gateway authentication attempts.
  *

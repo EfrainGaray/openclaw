@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { confirm as clackConfirm } from "@clack/prompts";
 import {
   listSandboxBrowsers,

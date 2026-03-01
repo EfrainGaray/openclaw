@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 set -euo pipefail
 
 if [[ -n "${IOS_DEVELOPMENT_TEAM:-}" ]]; then

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你想将 Claude Max 订阅与 OpenAI 兼容工具配合使用

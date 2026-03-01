@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type ParsedAgentSessionKey = {
   agentId: string;
   rest: string;

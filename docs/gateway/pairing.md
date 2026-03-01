@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Gateway-owned node pairing (Option B) for iOS and other remote nodes"
 read_when:

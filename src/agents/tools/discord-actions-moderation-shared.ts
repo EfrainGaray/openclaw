@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { PermissionFlagsBits } from "discord-api-types/v10";
 import { readNumberParam, readStringParam } from "./common.js";
 

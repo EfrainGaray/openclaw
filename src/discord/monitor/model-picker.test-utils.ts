@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ModelsProviderData } from "../../auto-reply/reply/commands-models.js";
 
 export function createModelsProviderData(

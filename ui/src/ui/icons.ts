@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { html, type TemplateResult } from "lit";
 
 // Lucide-style SVG icons

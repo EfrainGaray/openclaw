@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type InstallRecordBase = {
   source: "npm" | "archive" | "path";
   spec?: string;

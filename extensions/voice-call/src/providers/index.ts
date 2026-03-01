@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type { VoiceCallProvider } from "./base.js";
 export { MockProvider } from "./mock.js";
 export {

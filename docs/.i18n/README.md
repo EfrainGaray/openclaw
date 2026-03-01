@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # OpenClaw docs i18n assets
 
 This folder stores **generated** and **config** files for documentation translations.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { captureEnv, captureFullEnv, withEnv, withEnvAsync } from "./env.js";
 

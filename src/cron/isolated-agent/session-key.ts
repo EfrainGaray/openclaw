@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { toAgentStoreSessionKey } from "../../routing/session-key.js";
 
 export function resolveCronAgentSessionKey(params: {

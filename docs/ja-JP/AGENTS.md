@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # AGENTS.md - ja-JP docs translation workspace
 
 ## Read When

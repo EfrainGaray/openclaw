@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { IncomingMessage } from "node:http";
 import {
   AUTH_RATE_LIMIT_SCOPE_DEVICE_TOKEN,

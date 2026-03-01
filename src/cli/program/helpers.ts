@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function collectOption(value: string, previous: string[] = []): string[] {
   return [...previous, value];
 }

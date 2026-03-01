@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, test } from "vitest";
 import { applyToolPolicyPipeline } from "./tool-policy-pipeline.js";
 

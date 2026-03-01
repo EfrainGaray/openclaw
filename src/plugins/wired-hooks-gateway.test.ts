@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Test: gateway_start & gateway_stop hook wiring (server.impl.ts)
  *

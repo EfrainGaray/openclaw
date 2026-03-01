@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /* @vitest-environment jsdom */
 
 import { describe, expect, it, vi } from "vitest";

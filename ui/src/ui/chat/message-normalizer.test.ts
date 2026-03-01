@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import {
   normalizeMessage,

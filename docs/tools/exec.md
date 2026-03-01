@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Exec tool usage, stdin modes, and TTY support"
 read_when:

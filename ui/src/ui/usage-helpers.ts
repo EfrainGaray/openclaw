@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type UsageQueryTerm = {
   key?: string;
   value: string;

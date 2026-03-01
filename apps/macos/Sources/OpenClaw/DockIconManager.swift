@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import AppKit
 
 /// Central manager for Dock icon visibility.

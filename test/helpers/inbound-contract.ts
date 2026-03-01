@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { expect } from "vitest";
 import type { MsgContext } from "../../src/auto-reply/templating.js";
 import { normalizeChatType } from "../../src/channels/chat-type.js";

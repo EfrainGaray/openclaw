@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelAccountSnapshot, ChannelStatusIssue } from "../types.js";
 import { asString, collectIssuesForEnabledAccounts, isRecord } from "./shared.js";
 

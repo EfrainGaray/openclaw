@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { TelegramGroupConfig } from "../config/types.js";
 import { isRecord } from "../utils.js";
 

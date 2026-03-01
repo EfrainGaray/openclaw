@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Broadcast a WhatsApp message to multiple agents"
 read_when:

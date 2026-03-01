@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "OpenClaw logging: rolling diagnostics file log + unified log privacy flags"
 read_when:

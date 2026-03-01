@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { inboundCtxCapture as capture } from "../../../test/helpers/inbound-contract-dispatch-mock.js";
 import { expectInboundContextContract } from "../../../test/helpers/inbound-contract.js";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Command queue design that serializes inbound auto-reply runs"
 read_when:

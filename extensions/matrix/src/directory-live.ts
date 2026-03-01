@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { ChannelDirectoryEntry } from "openclaw/plugin-sdk";
 import { resolveMatrixAuth } from "./matrix/client.js";
 

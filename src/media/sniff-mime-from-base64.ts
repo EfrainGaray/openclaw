@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { detectMime } from "./mime.js";
 
 export async function sniffMimeFromBase64(base64: string): Promise<string | undefined> {

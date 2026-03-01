@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const SUBAGENT_TARGET_KIND_SUBAGENT = "subagent" as const;
 export const SUBAGENT_TARGET_KIND_ACP = "acp" as const;
 

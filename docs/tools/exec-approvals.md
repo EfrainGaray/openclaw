@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Exec approvals, allowlists, and sandbox escape prompts"
 read_when:

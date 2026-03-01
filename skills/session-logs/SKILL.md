@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: session-logs
 description: Search and analyze your own session logs (older/parent conversations) using jq.

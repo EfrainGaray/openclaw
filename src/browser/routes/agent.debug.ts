@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import crypto from "node:crypto";
 import path from "node:path";
 import type { BrowserRouteContext } from "../server-context.js";

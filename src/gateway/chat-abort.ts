@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isAbortRequestText } from "../auto-reply/reply/abort.js";
 
 export type ChatAbortControllerEntry = {

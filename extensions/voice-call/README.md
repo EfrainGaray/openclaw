@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # @openclaw/voice-call
 
 Official Voice Call plugin for **OpenClaw**.

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { fetchBrowserJson } from "./client-fetch.js";
 
 export type BrowserStatus = {

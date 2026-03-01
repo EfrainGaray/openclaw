@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Exploration: model config, auth profiles, and fallback behavior"
 read_when:

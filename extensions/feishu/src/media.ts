@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fs from "fs";
 import path from "path";
 import { Readable } from "stream";

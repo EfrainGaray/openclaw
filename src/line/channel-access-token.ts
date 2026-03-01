@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function resolveLineChannelAccessToken(
   explicit: string | undefined,
   params: { accountId: string; channelAccessToken: string },

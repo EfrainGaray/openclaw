@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type InstallCommandResult = {
   code: number | null;
   stdout: string;

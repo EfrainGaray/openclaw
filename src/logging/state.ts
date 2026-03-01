@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const loggingState = {
   cachedLogger: null as unknown,
   cachedSettings: null as unknown,

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Contract for `secrets apply` plans: allowed target paths, validation, and ref-only auth-profile behavior"
 read_when:

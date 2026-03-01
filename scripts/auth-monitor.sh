@@ -1,4 +1,5 @@
 #!/bin/bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # Auth Expiry Monitor
 # Run via cron or systemd timer to get proactive notifications
 # before Claude Code auth expires.

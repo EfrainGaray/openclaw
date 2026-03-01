@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { CommandHandlerResult } from "../commands-types.js";
 import { buildSubagentsHelp, stopWithText } from "./shared.js";
 

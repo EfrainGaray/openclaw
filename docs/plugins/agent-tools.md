@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Write agent tools in a plugin (schemas, optional tools, allowlists)"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { searchGraphUsers } from "./graph-users.js";
 import {
   listChannelsForTeam,

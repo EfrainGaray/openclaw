@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type SubagentDeliveryPath = "queued" | "steered" | "direct" | "none";
 
 export type SubagentAnnounceQueueOutcome = "steered" | "queued" | "none";

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { buildUntrustedChannelMetadata } from "../../security/channel-metadata.js";
 
 export function resolveSlackRoomContextHints(params: {

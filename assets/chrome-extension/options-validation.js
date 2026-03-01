@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const PORT_GUIDANCE = 'Use gateway port + 3 (for gateway 18789, relay is 18792).'
 
 function hasCdpVersionShape(data) {

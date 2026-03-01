@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { getThreadBindingManager } from "../../../discord/monitor/thread-bindings.js";
 import type { CommandHandlerResult } from "../commands-types.js";
 import {

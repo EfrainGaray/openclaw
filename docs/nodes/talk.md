@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Talk mode: continuous speech conversations with ElevenLabs TTS"
 read_when:

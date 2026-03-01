@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AssistantMessage } from "@mariozechner/pi-ai";
 
 const ZERO_USAGE: AssistantMessage["usage"] = {

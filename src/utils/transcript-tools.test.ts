@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { countToolResults, extractToolCallNames, hasToolCall } from "./transcript-tools.js";
 

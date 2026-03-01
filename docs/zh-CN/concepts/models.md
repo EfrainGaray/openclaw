@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 添加或修改模型 CLI（models list/set/scan/aliases/fallbacks）

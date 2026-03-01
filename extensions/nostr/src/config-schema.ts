@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { MarkdownConfigSchema, buildChannelConfigSchema } from "openclaw/plugin-sdk";
 import { z } from "zod";
 

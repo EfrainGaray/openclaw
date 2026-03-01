@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";

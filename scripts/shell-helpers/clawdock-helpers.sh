@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# OPENCLAW_TEST_MARKER: codex-controlled-test
 # ClawDock - Docker helpers for OpenClaw
 # Inspired by Simon Willison's "Running OpenClaw in Docker"
 # https://til.simonwillison.net/llms/openclaw-docker

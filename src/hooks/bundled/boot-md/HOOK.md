@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: boot-md
 description: "Run BOOT.md on gateway startup"

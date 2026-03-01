@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 构建或调试节点客户端（iOS/Android/macOS 节点模式）

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { CommandLane } from "../../process/lanes.js";
 
 export function resolveSessionLane(key: string) {

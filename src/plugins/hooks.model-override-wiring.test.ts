@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Layer 2: Explicit model/prompt hook wiring tests.
  *

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const TELEPHONY_SAMPLE_RATE = 8000;
 
 function clamp16(value: number): number {

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function splitTrailingAuthProfile(raw: string): {
   model: string;
   profile?: string;

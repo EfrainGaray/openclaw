@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { abortEmbeddedPiRun } from "../../../agents/pi-embedded.js";
 import { markSubagentRunTerminated } from "../../../agents/subagent-registry.js";
 import {

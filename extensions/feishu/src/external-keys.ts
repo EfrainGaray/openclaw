@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 const CONTROL_CHARS_RE = /[\u0000-\u001f\u007f]/;
 const MAX_EXTERNAL_KEY_LENGTH = 512;
 

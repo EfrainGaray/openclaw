@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { QueueSettings } from "./queue.js";
 
 export type ActiveRunQueueAction = "run-now" | "enqueue-followup" | "drop";

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when:
   - 你想通过 Tailscale + CoreDNS 实现广域设备发现（DNS-SD）

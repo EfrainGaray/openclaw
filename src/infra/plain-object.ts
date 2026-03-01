@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Strict plain-object guard (excludes arrays and host objects).
  */

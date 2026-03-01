@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Updating OpenClaw safely (global install or source), plus rollback strategy"
 read_when:

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import SwiftUI
 #if canImport(UIKit)
 import UIKit

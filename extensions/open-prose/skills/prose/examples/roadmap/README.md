@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Roadmap Examples
 
 These examples demonstrate **planned** OpenProse syntax that is **not yet implemented**.

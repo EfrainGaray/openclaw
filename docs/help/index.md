@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Help hub: common fixes, install sanity, and where to look when something breaks"
 read_when:

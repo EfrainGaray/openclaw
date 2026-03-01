@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { pathToFileURL } from "node:url";
 
 type ModuleNamespace = Record<string, unknown>;

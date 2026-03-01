@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createHash } from "node:crypto";
 import path from "node:path";
 

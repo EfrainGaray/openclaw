@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { execFile, type ExecFileOptionsWithStringEncoding } from "node:child_process";
 
 export type ExecResult = { stdout: string; stderr: string; code: number };

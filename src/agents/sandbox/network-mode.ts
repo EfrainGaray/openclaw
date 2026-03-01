@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type NetworkModeBlockReason = "host" | "container_namespace_join";
 
 export function normalizeNetworkMode(network: string | undefined): string | undefined {

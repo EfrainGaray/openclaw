@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 /**
  * Inbound webhook handler for Synology Chat outgoing webhooks.
  * Parses form-urlencoded body, validates security, delivers to agent.

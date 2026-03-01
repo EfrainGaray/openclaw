@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { beforeEach, vi } from "vitest";
 
 type AsyncMock<TArgs extends unknown[] = unknown[], TResult = unknown> = {

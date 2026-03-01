@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { RunRecord, RunState, TerminationReason } from "./types.js";
 
 function nowMs() {

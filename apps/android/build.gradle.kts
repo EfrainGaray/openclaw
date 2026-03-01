@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 plugins {
   id("com.android.application") version "9.0.1" apply false
   id("com.android.test") version "9.0.1" apply false

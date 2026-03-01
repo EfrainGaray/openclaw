@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { CallManager } from "../manager.js";
 
 const CHECK_INTERVAL_MS = 30_000;

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Tool-loop detection"
 description: "Configure optional guardrails for preventing repetitive or stalled tool-call loops"

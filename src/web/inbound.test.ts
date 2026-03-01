@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { extractLocationData, extractMediaPlaceholder, extractText } from "./inbound.js";
 

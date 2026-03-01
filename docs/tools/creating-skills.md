@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "Creating Skills"
 summary: "Build and test custom workspace skills with SKILL.md"

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # Lobster
 
 Lobster executes multi-step workflows with approval checkpoints. Use it when:

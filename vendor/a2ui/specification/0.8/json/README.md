@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # A2UI JSON Schema Files
 
 This directory contains the formal JSON Schema definitions for the A2UI protocol.

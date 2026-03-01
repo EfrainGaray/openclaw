@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export { runDaemonInstall } from "./install.js";
 export {
   runDaemonRestart,

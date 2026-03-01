@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function normalizePluginHttpPath(
   path?: string | null,
   fallback?: string | null,

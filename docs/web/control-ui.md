@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Browser-based control UI for the Gateway (chat, nodes, config)"
 read_when:

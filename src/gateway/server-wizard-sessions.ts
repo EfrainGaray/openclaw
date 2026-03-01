@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { WizardSession } from "../wizard/session.js";
 
 export function createWizardSessionTracker() {

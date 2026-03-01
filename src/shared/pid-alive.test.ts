@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import fsSync from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { isPidAlive } from "./pid-alive.js";

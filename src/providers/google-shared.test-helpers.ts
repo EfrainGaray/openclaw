@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Model } from "@mariozechner/pi-ai/dist/types.js";
 import { expect } from "vitest";
 

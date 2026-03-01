@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { findMessagingTmpdirCallLines } from "../../scripts/check-no-random-messaging-tmp.mjs";
 

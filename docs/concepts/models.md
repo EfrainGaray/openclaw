@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Models CLI: list, set, aliases, fallbacks, scan, status"
 read_when:

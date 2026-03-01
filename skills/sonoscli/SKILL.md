@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 name: sonoscli
 description: Control Sonos speakers (discover/status/play/volume/group).

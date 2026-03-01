@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { OpenClawConfig, OpenClawPluginApi } from "openclaw/plugin-sdk";
 
 type ThreadOwnershipConfig = {

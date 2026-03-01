@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export const MOONSHOT_KIMI_K2_DEFAULT_ID = "kimi-k2-0905-preview";
 export const MOONSHOT_KIMI_K2_CONTEXT_WINDOW = 256000;
 export const MOONSHOT_KIMI_K2_MAX_TOKENS = 8192;

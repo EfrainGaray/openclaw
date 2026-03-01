@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type SandboxDockerSettings = {
   /** Docker image to use for sandbox containers. */
   image?: string;

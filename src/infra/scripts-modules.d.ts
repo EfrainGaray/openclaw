@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 declare module "../../scripts/run-node.mjs" {
   export const runNodeWatchedPaths: string[];
   export function runNodeMain(params?: {

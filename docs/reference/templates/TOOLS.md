@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: "TOOLS.md Template"
 summary: "Workspace template for TOOLS.md"

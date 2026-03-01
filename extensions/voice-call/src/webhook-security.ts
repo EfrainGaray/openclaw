@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import crypto from "node:crypto";
 import { getHeader } from "./http-headers.js";
 import type { WebhookContext } from "./types.js";

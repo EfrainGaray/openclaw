@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export function formatLinkUnderstandingBody(params: { body?: string; outputs: string[] }): string {
   const outputs = params.outputs.map((output) => output.trim()).filter(Boolean);
   if (outputs.length === 0) {

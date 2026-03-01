@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { EventEmitter } from "node:events";
 
 export type DiscordGatewayHandle = {

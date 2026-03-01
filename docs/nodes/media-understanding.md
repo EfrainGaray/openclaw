@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Inbound image/audio/video understanding (optional) with provider + CLI fallbacks"
 read_when:

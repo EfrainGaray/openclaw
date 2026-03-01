@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Use Anthropic Claude via API keys or setup-token in OpenClaw"
 read_when:

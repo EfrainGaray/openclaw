@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "How OpenClaw builds prompt context and reports token usage + costs"
 read_when:

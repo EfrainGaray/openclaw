@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { loadWebMedia } from "../web/media.js";
 import { saveMediaBuffer } from "./store.js";
 

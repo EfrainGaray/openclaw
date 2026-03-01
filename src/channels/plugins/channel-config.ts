@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export type { ChannelEntryMatch, ChannelMatchSource } from "../channel-config.js";
 export {
   applyChannelMatchMeta,

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { DiscordSlashCommandConfig } from "../../config/types.discord.js";
 
 export function resolveDiscordSlashCommandConfig(

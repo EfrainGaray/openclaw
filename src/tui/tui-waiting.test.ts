@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, expect, it } from "vitest";
 import { buildWaitingStatusMessage, pickWaitingPhrase } from "./tui-waiting.js";
 

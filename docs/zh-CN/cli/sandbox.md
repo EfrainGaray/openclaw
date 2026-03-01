@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 read_when: You are managing sandbox containers or debugging sandbox/tool-policy behavior.
 status: active

@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { RuntimeEnv } from "../runtime.js";
 import { displayPath } from "../utils.js";
 import { CONFIG_PATH } from "./paths.js";

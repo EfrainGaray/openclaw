@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Dev agent AGENTS.md (C-3PO)"
 read_when:

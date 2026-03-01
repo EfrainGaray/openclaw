@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 export { resolveAgentDir, resolveAgentWorkspaceDir } from "./agents/agent-scope.ts";
 
 export { DEFAULT_MODEL, DEFAULT_PROVIDER } from "./agents/defaults.ts";

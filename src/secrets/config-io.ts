@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { createConfigIO } from "../config/config.js";
 
 const silentConfigIoLogger = {

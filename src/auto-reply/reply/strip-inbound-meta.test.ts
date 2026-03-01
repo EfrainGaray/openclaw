@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, it, expect } from "vitest";
 import { stripInboundMetadata } from "./strip-inbound-meta.js";
 

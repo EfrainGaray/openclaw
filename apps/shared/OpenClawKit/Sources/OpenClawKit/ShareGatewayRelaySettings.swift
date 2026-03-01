@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import Foundation
 
 public struct ShareGatewayRelayConfig: Codable, Sendable, Equatable {

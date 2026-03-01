@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { isPlainObject } from "../infra/plain-object.js";
 
 /**

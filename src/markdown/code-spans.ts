@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { parseFenceSpans, type FenceSpan } from "./fences.js";
 
 export type InlineCodeState = {

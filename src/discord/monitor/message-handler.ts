@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { Client } from "@buape/carbon";
 import { hasControlCommand } from "../../auto-reply/command-detection.js";
 import {

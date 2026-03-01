@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { MediaUnderstandingCapability } from "./types.js";
 
 const MB = 1024 * 1024;

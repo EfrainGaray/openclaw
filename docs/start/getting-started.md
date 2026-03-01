@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "Get OpenClaw installed and run your first chat in minutes."
 read_when:

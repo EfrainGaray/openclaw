@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import type { AuthChoice, OnboardOptions } from "./onboard-types.js";
 
 type OnboardProviderAuthOptionKey = keyof Pick<

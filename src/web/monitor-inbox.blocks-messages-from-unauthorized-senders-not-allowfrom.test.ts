@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import "./monitor-inbox.test-harness.js";
 import { describe, expect, it, vi } from "vitest";
 import { monitorWebInbox } from "./inbound.js";

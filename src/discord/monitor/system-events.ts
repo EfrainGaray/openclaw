@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { type Message, MessageType } from "@buape/carbon";
 import { formatDiscordUserTag } from "./format.js";
 

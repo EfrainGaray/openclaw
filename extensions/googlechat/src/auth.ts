@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { GoogleAuth, OAuth2Client } from "google-auth-library";
 import type { ResolvedGoogleChatAccount } from "./accounts.js";
 

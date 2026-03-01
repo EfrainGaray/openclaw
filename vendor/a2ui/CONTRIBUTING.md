@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 # How to contribute to A2UI
 
 We'd love to accept your patches and contributions to this project.

@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 title: Lobster
 summary: "Typed workflow runtime for OpenClaw with resumable approval gates."

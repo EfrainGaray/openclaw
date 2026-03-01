@@ -1,3 +1,4 @@
+// OPENCLAW_TEST_MARKER: codex-controlled-test
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import * as normalize from "./normalize.js";
 import { resolveWhatsAppOutboundTarget } from "./resolve-outbound-target.js";

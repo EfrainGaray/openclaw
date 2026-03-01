@@ -1,3 +1,4 @@
+<!-- OPENCLAW_TEST_MARKER: codex-controlled-test -->
 ---
 summary: "ClawHub guide: public skills registry + CLI workflows"
 read_when:
